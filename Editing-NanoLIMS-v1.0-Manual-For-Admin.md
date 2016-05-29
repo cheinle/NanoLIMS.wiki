@@ -56,9 +56,11 @@ Unzip ‘NanoLIMS-master.zip’ and rename file to ‘nanolims’
 > mv NanoLIMS-master nanolims
 
 ### Set paths for NanoLIMS by telling it where you put your nanolims folder
-If stored in a subdirectory of document root directory, set path to these files at the top of the page in login.php ‘Set Variable For Document Root Path’. This will be the path from your document root directory to any subdirectory within it
+If stored in a subdirectory of document root directory, set path to these files at the top of the page in variable $path_to_webroot in login.php near ‘Set Variable For Document Root Path’ and variable $logout_path in path.php. This will be the path from your document root directory to any subdirectory within it
 
 [[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/admin/path_to_webroot.png]]
+
+[[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/admin/path.PNG]]
 
 Change $site_url in password_rest/forgot_passwordck.php to your domain name. This is used to create email to send to user for re-setting password.  
 Ex: $site_url = “[domain name of my website]/password_reset/”;
