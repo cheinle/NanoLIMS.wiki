@@ -7,7 +7,7 @@
 * [Updating Samples](#updating-samples)
 * [Query Info](#query-info)
 * [Bulk Update Samples](#bulk-update-samples)
-* [Add Custom Daily Data Info](#add-custom-daily-data-info)
+* [Add Custom Info](#add-custom-info)
 * [Pooling Samples](#pooling-samples)
 * [Recording and Viewing Sequencing Submission Info](#recording-and-viewing-sequencing-submission-info)
 * [Label Making](#label-making)
@@ -128,7 +128,8 @@ Click Submit
 Fill out information and click button to update
 Only samples which have a check will be updated
 
-# Add Custom Daily Data Info
+# Add Custom Info
+###Daily Data
 Users can record custom daily sampling info based on date and location
 Select ‘Daily Data’ from main toolbar
 Select ‘Add Daily Data’ from dropdown menu
@@ -144,6 +145,11 @@ _Note: all measurements are record to 3 digits and 2 decimal places ex: 999.99_
 To update daily data info, select ‘Daily Data’ from main toolbar and select ‘Update Daily Data’. Edit entries as needed, delete sensors, or add more sensors
 
 To query daily data info, select ‘Daily Data’ from main toolbar and select ‘Query Daily Data’ from dropdown. Select date and/ or  location interested in. Option to view all daily data info
+
+###Custom Sample Fields
+NanoLIMS currently allows admins to add up to 10 custom numeric entries and 10 custom text entries (free text or dropdown). All numeric entries are of the form 999.99 and are checked for this format.  These can then be populated using the ‘custom fields’ tab on the ‘Insert Samples’ or ‘Update Samples’ forms
+
+[[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/user/custom_sample_entry.png]]
 
 # Pooling Samples
 If you are pooling raw samples for processing, add the multiple samplers used when entering the sample into the database
