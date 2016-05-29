@@ -1,12 +1,12 @@
 # Table Of Contents
 
-* Database Relationship
-* Database Maintenance
-* Known Constraints
-* Sequencing
-* Plugins and Templates Included
-* Other
-* Disclaimer
+* [Database Relationship](#database-relationship)
+* [Database Maintenance](#database-maintenance)
+* [Known Constraints](#known-constraints)
+* [Sequencing](#sequencing)
+* [Plugins and Templates Included](#plugins-and-templates-included)
+* [Other](#other)
+* [Disclaimer](#disclaimer)
 
 
 # Database Relationship
@@ -19,6 +19,8 @@ Database uses INNODB foreign key constraints
 # Database Maintenance
 To restrict login access to admins only, convert $database_down = ‘false’ to ‘true’ at the top of login.php
 
+[[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/developer/database_down.png]]
+
 # Known Constraints
 Deleting Samples - Samples cannot be deleted through webUI, nor can their visibility be changed. to delete a sample, admin must delete sample name in all tables in the order below
 * read_submission (if exists)
@@ -29,7 +31,7 @@ Deleting Samples - Samples cannot be deleted through webUI, nor can their visibi
 * sample_samplers
 * sample
 
-CAUTION: It is advised to update sample entry with new sample information using the web interface instead of deleting sample from database
+_CAUTION: It is advised to update sample entry with new sample information using the web interface instead of deleting sample from database_
 	
 Pooling Samples - Users can currently only pool up to 6 samplers. Pooling is only set up to create a new sample for DNA extraction. If samples which have DNA extraction info are pooled, no old DNA extraction info will be moved to the new sample. Samples can belong to multiple pools. 
 
