@@ -10,7 +10,8 @@
 
 
 # Database Relationship
-Database schema (see supplementary material)
+[Database schema](https://github.com/cheinle/NanoLIMS/blob/master/Important%20Accessories.zip)
+_(database_schema.pdf included in Important_Accessories.zip)_
 
 Database uses INNODB foreign key constraints
 * ON UPDATE: CASCADE: Delete or update the row from the parent table, and automatically delete or update the matching rows in the child table
