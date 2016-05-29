@@ -70,7 +70,7 @@ Ex: $site_url = “[domain name of my website]/password_reset/”;
 Open nanolims directory
 
 Move ‘Important Accessories.zip’ out of webroot
-Contains four files: NanoLIMS Manual 1.0, am_production_empty.sql, am_production_demo.sql, and example_connection.txt
+Contains four files: database_schema.pdf, am_production_empty.sql, am_production_demo.sql, and example_connection.txt
 > mv Important Accessories.zip ../../     Or    Ex: > mv Important Accessories.zip /var/www/
 
 Unzip 
