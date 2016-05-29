@@ -169,13 +169,13 @@ The new sample created will have sample type ‘P’ for pooled and location, re
 
 Old samples can not longer be edited and will block you from doing so
 
-Warning: At this time, pools cannot be edited.Final pooled sample can also have pooled options changed to other options. Samplers of pooled samples have a start and end time of 01:00:00
+_Warning: At this time, pools cannot be edited.Final pooled sample can also have pooled options changed to other options. Samplers of pooled samples have a start and end time of 01:00:00_
 
 To Query pooled raw samples, follow same instructions as querying samples. View multiple samplers used in the dropdown residing in the ‘samplers’ column
 
 To query pooled samples for DNA extraction
 Select ‘Query Info’ from main toolbar
-Select “Query Pooled Sample Ino’ from the dropdown
+Select “Query Pooled Sample Info’ from the dropdown
 Select Date and/or sample name or display all 
 Click Submit
 
