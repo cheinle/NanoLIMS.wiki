@@ -1,17 +1,17 @@
 #Table Of Contents
 
-* User Registration
-* Request Project Name
-* Populate Dropdown Options (optional)
-* Adding Samples To An Existing Project
-* Updating Samples
-* Query Info
-* Bulk Update Samples
-* Add Custom Daily Data Info
-* Pooling Samples
-* Recording & Viewing Sequencing Submission Info
-* Label Making
-* FAQ
+* [User Registration](#user-registration)
+* [Request Project Name](#request-project-name)
+* [Populate Dropdown Options] (optional)(#populate-dropdown-options )
+* [Adding Samples To An Existing Project](#addming-samples-to-an-existing-project)
+* [Updating Samples](#updating-samples)
+* [Query Info](#query-info)
+* [Bulk Update Samples](#bulk-update-samples)
+* [Add Custom Daily Data Info](#add-custom-daily-data-info)
+* [Pooling Samples](#pooling-samples)
+* [Recording & Viewing Sequencing Submission Info](#recording-&-viewing-sequencing-submission-info)
+* [Label Making](#label-making)
+* [FAQ](#faq)
 
 
 # User Registration
