@@ -1,6 +1,6 @@
 #Table of Contents
 
-* [Install Apache MySQL and PHP](#install-apache-mysql-and-PHP) 							
+* [Install Apache MySQL and PHP](#install-apache-mysql-and-php) 							
 * [Download Files From Github](#download-files-from-github)
 * [Security - Where To Store Passwords](#security---where-to-store-database-connection--permissions-)
 * [Creating Admin User](#creating-admin-user)
@@ -263,7 +263,7 @@ Blank-Sterilization sample types are currently are set to have no sampling durat
 
 [[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/admin/sample_type.png]]
 
-# Approve Projects As Needed
+# Approve Project Names As Needed
 Once a user has requested a project name to be added to the database, the admin will be sent an email with this information
 
 Login and select ‘Admin Tools’ and then select ‘Add Project Name’
