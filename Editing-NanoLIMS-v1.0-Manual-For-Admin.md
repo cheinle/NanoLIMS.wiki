@@ -94,14 +94,20 @@ Replace ‘include('/my/connection/path/example_connection.txt');’ to the path
 Ex: include('/var/www/nanolims_config/connection.txt');
 
 Ensure read and write access for the following files for user ‘other’ (Each command assumes you are in nanolims directory):
-*/sequencing/sequencing_sample_submission_forms/ , sequencing_form.xlsx, and document_name.xls
+
+* /sequencing/sequencing_sample_submission_forms/ , sequencing_form.xlsx, and document_name.xls
+
 > cd /sequencing/sequencing_sample_submission_forms/
 > chmod o+rw document_name.xls
 > chmod o+rw sequencing_form.xlsx
-*/query_sample/document_name.xls
+
+* /query_sample/document_name.xls
+
 > cd /query_sample/
 > chmod o+rw document_name.xls
-*/labels/document_name.xls
+
+* /labels/document_name.xls
+
 > cd /labels/
 > chmod o+rw document_name.xls
 
