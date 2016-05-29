@@ -1,21 +1,21 @@
 #Table of Contents
 
-* Install Apache, MySQL, & PHP 							
-* Download Files From Github
-* Security - Where To Store Passwords
-* Creating Admin User
-* Creating More Users
-* How to Customize Colors and Homepage Picture
-* Set-up Freezer Storage
-* Set-up Sample Types
-* Approve Project Names As Needed
-* Add Dropdown Options
-* Update Dropdown Options
-* Change Visibility
-* Create Custom Fields
-* Disclaimer
+* [Install Apache MySQL and PHP](#install-apache-mysql-and-PHP) 							
+* [Download Files From Github](#download-files-from-github)
+* [Security - Where To Store Passwords](#security---where-to-store-database-connection--permissions-)
+* [Creating Admin User](#creating-admin-user)
+* [Creating More Users](#creating-more-users)
+* [How to Customize Colors and Homepage Picture](#how-to-customize-colors-and-homepage-picture)
+* [Set-up Freezer Storage](#set---up-freezer-types)
+* [Set-up Sample Types](#set---up-sample-types)
+* [Approve Project Names As Needed](#approve-project-names-as-needed)
+* [Add Dropdown Options](#add-dropdown-options)
+* [Update Dropdown Options](#update-dropdown-options)
+* [Change Visibility](#change-visibility)
+* [Create Custom Fields](#create-custom-fields)
+* [Disclaimer](#disclaimer)
 
-# Install Apache, MySQL, & PHP\* \*\*
+# Install Apache MySQL and PHP
 NanoLIMS tested using XAMPP on Windows 7 & 8 and LAMPP stack on CentOS release 6.6 (Final)
 
 Development: XAMPP v3.2.1 - Apache 2.4.10, MySQL 5.6.20, PHP 5.5.15, phpmyadmin 4.2.7.1
