@@ -324,7 +324,7 @@ Select Field Type (Numeric Input, Text Input, or Text Dropdown)
 If Text Dropdown, enter dropdown options seperated by semi-colon in ‘Enter Dropdown Options’
 Select if the new field is to be required input for each sample. 
 
-_/*/*Created Fields can be edited and visibility changed using the ‘Update Dropdown Options’ and ‘Change Visibility’ functions as noted above_
+_**Created Fields can be edited and visibility changed using the ‘Update Dropdown Options’ and ‘Change Visibility’ functions as noted above_
 
 [[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/admin/add_custom.png]]
 
