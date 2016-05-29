@@ -149,7 +149,7 @@ To query daily data info, select ‘Daily Data’ from main toolbar and select �
 ###Custom Sample Fields
 NanoLIMS currently allows admins to add up to 10 custom numeric entries and 10 custom text entries (free text or dropdown). All numeric entries are of the form 999.99 and are checked for this format.  These can then be populated using the ‘custom fields’ tab on the ‘Insert Samples’ or ‘Update Samples’ forms
 
-[[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/user/custom_sample_entry.png]]
+[[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/user/custom_sample_entry.PNG]]
 
 # Pooling Samples
 If you are pooling raw samples for processing, add the multiple samplers used when entering the sample into the database
