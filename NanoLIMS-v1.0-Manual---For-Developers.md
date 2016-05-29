@@ -19,7 +19,7 @@ Database uses INNODB foreign key constraints
 # Database Maintenance
 To restrict login access to admins only, convert $database_down = ‘false’ to ‘true’ at the top of login.php
 
-[[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/developer/database_down.png]]
+[[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/developer/database_down.PNG]]
 
 # Known Constraints
 Deleting Samples - Samples cannot be deleted through webUI, nor can their visibility be changed. to delete a sample, admin must delete sample name in all tables in the order below
