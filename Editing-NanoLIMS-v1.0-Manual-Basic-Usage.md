@@ -2,14 +2,14 @@
 
 * [User Registration](#user-registration)
 * [Request Project Name](#request-project-name)
-* [Populate Dropdown Options] (optional)(#populate-dropdown-options )
+* [Populate Dropdown Options](#populate-dropdown-options ) (optional)
 * [Adding Samples To An Existing Project](#addming-samples-to-an-existing-project)
 * [Updating Samples](#updating-samples)
 * [Query Info](#query-info)
 * [Bulk Update Samples](#bulk-update-samples)
 * [Add Custom Daily Data Info](#add-custom-daily-data-info)
 * [Pooling Samples](#pooling-samples)
-* [Recording & Viewing Sequencing Submission Info](#recording-&-viewing-sequencing-submission-info)
+* [Recording and Viewing Sequencing Submission Info](#recording-and-viewing-sequencing-submission-info)
 * [Label Making](#label-making)
 * [FAQ](#faq)
 
@@ -147,7 +147,7 @@ To view past read submissions, see Query Info and choose ‘Bulk Update AND View
 
 Note: If you do not see the correct options under ‘Database Submitted To’ or ‘Type Of Experiment Submitted, ask Admin to update under ‘Admin Tools’ -> ‘Add Dropdown options’ and choose table names ‘Read Subm Database’ or ‘Read Subm Exp Types’
 
-# Recording  & Viewing Sequencing Submission Info
+# Recording and Viewing Sequencing Submission Info
 Recording
 
 Note: the sequencing submission ids and forms were built specifically for the current SCELSE lab needs
