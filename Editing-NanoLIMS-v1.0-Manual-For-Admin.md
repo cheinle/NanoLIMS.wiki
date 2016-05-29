@@ -93,6 +93,8 @@ Change back to nanolims folder and edit ‘database_connection.php’
 Replace ‘include('/my/connection/path/example_connection.txt');’ to the path where your new connection.txt is stored and save
 Ex: include('/var/www/nanolims_config/connection.txt');
 
+[[/database/connection.jpg|align=center]]
+
 Ensure read and write access for the following files for user ‘other’ (Each command assumes you are in nanolims directory):
 
 * /sequencing/sequencing_sample_submission_forms/ , sequencing_form.xlsx, and document_name.xls
