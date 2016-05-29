@@ -55,13 +55,18 @@ Unzip ‘NanoLIMS-master.zip’ and rename file to ‘nanolims’
 > unzip NanoLIMS-master.zip
 > mv NanoLIMS-master nanolims
 
-Set paths for NanoLIMS by telling it where you put your nanolims folder
+### Set paths for NanoLIMS by telling it where you put your nanolims folder
 If stored in a subdirectory of document root directory, set path to these files at the top of the page in login.php ‘Set Variable For Document Root Path’. This will be the path from your document root directory to any subdirectory within it
 
+[[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/admin/path_to_webroot.png]]
 
 Change $site_url in password_rest/forgot_passwordck.php to your domain name. This is used to create email to send to user for re-setting password.  
 Ex: $site_url = “[domain name of my website]/password_reset/”;
-Separate ‘Important Accessories.zip’ from files and remove from webroot
+
+[[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/admin/site_url.png]]
+
+
+### Separate ‘Important Accessories.zip’ from files and remove from webroot
 Open nanolims directory
 
 Move ‘Important Accessories.zip’ out of webroot
@@ -92,8 +97,6 @@ Change back to nanolims folder and edit ‘database_connection.php’
 
 Replace ‘include('/my/connection/path/example_connection.txt');’ to the path where your new connection.txt is stored and save
 Ex: include('/var/www/nanolims_config/connection.txt');
-
-[[/database/connection.jpg|align=center]]
 
 Ensure read and write access for the following files for user ‘other’ (Each command assumes you are in nanolims directory):
 
@@ -179,16 +182,26 @@ Continue onto Create Admin User portion of manual to login and view pre populate
 # Creating Admin User	
 In your web browser go to http://youripaddress.com/login.php and select ‘Create an account’ 
 
+[[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/admin/create_an_account.png]]
+
 Enter account details and check the checkbox ‘Sign-Up As System Admin’
+
+[[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/admin/signup.png]]
+
 
 If you are the first user in the database you are now the system admin and also the only user. All other new users,including any new alternative system admin, will follow the same steps but an email approval will be sent to you to activate their accounts. 
 
 Alternatively, admins can create new users in the webUI using the ‘Add Users’ feature under ‘Admin Tools’
 
-Activating User Accounts:
+## Activating User Accounts:
 Once you receive an email notification for adding a new user, login with your username and password and select ‘Admin Tools’ from the toolbar and then select ‘Change Visibility’  from the dropdown 
 
+[[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/admin/activate_user.png]]
+
+
 Use ‘Option2: Make Visible’, to  activate your user. Select Table Name ‘user’ and then select the user’s email address from ‘Field Value Name’ dropdown. Select Yes or No if the user should be added as an admin in dropdown ‘Admin?’, granting them access to the Admin Tools. Manually send an email to user letting them know their account has been activated
+
+[[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/admin/activate_user2.png]]
 
 # Creating More Users
 Admins can create new users in the webUI using the ‘Add Users’ feature under ‘Admin Tools’
@@ -204,26 +217,36 @@ Navigation bar colors can be edited in Navigation Bar section
 
 Login page background can be changed in aquired/assets/img/bg. Login rotates through 4 images. Upload image and rename to 1.jpg-4.jpg
 
+[[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/admin/css.png]]
 
 # Set-up Freezer Storage
 Select ‘Admin Tools’ from main toolbar
 Select ‘Add Freezer/Drawer’ from dropdown
+
+[[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/admin/freezer.png]]
 
 To add Freezer Names
 Select ‘Add Freezers’ from dropdown
 Enter Freezer name in ‘New Freezer Name’ input
 Click ‘Submit Button
 
+[[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/admin/freezer2.png]]
+
+
 To add Drawer Names
 Select ‘Add Drawers’ from dropdown
 Enter Drawer name in ‘New Drawer Name’ input
 Click ‘Submit Button
+
+[[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/admin/drawer.png]]
 
 To link Drawers to Freezers
 Select ‘Connect Drawers To Freezers’ from dropdown
 Select a Freezer Name from ‘Pick A Freezer’ dropdown for which you would like to link specific drawers to
 Select a Drawer Name from ‘Pick A Freezer’ dropdown for which you would like to assiciate with the above named freezer
 Click Submit button. Repeat as needed
+
+[[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/admin/freezer_drawer.png]]
 
 # Set-up Sample Types
 Select ‘Add Sample Type’ from ‘Admin Tools’ on the main toolbar
@@ -238,12 +261,16 @@ Sample Name: 2015/10/21MyFirstProjectF001
 _Note: Sample types P (pooling) and B (sterilization blank) come already populated. 
 Blank-Sterilization sample types are currently are set to have no sampling duration regardless of what is input_
 
+[[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/admin/sample_type.png]]
+
 # Approve Projects As Needed
 Once a user has requested a project name to be added to the database, the admin will be sent an email with this information
 
 Login and select ‘Admin Tools’ and then select ‘Add Project Name’
 
 Fill out information using the information in the email sent to you. Email user separately, before entering any information, if there are any questions. An email will automatically be generated to notify the user that their project name has been approved and entered, once you submit the form
+
+[[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/admin/add_project_admin.png]]
 
 # Add Dropdown Options
 Admins can quickly add options to any dropdown option used for sample entry
@@ -258,7 +285,7 @@ Press the Add button
 
 _Note : Users can also add a to limited amount of fields on their own under ‘Update Sample Fields’_
 
-
+[[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/admin/add_dropdown.png]]
 
 # Update Dropdown Options
 Admins can update options to any dropdown option used for sample entry. This option would most likely be used to correct typing errors. Updates will update all old entries in the database automatically 
@@ -273,6 +300,7 @@ Correct the entry in the ‘Edit Entry Here’ Box
 
 Press the Update button
 
+[[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/admin/update_dropdown.png]]
 
 # Change Visibility
 Admins can delete options to any dropdown option used for sample entry by changing their visibility in the database. This option may be used if an option is no longer being used and should not be chosen. Updates to visibility will remove the option from being chosen but does not change any sample entries which have been entered with the option that is being removed. 
@@ -283,6 +311,7 @@ Choose desired table to update from the Table Name dropdown (ex: Media Type)
 Select the entry that you would like to delete
 Press the Delete button
 
+[[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/admin/change_visibility.png]]
 
 # Create Custom Fields 
 Admins can add custom fields to record custom information about their samples
@@ -297,7 +326,7 @@ Select if the new field is to be required input for each sample.
 
 _/*/*Created Fields can be edited and visibility changed using the ‘Update Dropdown Options’ and ‘Change Visibility’ functions as noted above_
 
+[[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/admin/add_custom.png]]
 
 # Disclaimer
 All NanoLIMS users are responsible for their own data security. Please take any necessary extra precautions to reduce the inherent risk involved with database exposure to the internet such as SQLi and xxs attacks. NanoLIMS utilizes prepared statements and htmlspecialchars to help protect against these attacks. However, NanoLIMS has been created for a closed internet connection and has not been rigorously tested against these types of attacks Please backup all database information as needed
-
