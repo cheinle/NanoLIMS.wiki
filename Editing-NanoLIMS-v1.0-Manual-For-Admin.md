@@ -72,7 +72,7 @@ Ex: $site_url = “[domain name of my website]/password_reset/”;
 Open nanolims directory
 
 Move ‘Important Accessories.zip’ out of webroot
-Contains four files: database_schema.pdf, am_production_empty.sql, am_production_demo.sql, and example_connection.txt
+Contains four files: database_schema.pdf, nanolims_empty.sql, nanolims_demo.sql, and example_connection.txt
 > mv Important Accessories.zip ../../     Or    Ex: > mv Important Accessories.zip /var/www/
 
 Unzip 
@@ -121,7 +121,7 @@ Ensure read and write access for the following files for user ‘other’ (Each 
 _\*assumes you have sudo rights to these folders_
 
 # Upload Database Structure
-## DEMO:Import am_production_demo.sql to MYSQL
+## DEMO:Import nanolims_demo.sql to MYSQL
 Sign into your sql database from your ‘Important Accessories’ directory
 > mysql -u [username] -p
 
@@ -129,7 +129,7 @@ Create a new database
 > CREATE DATABASE nanolims_demo;
 
 Import sql file found in the ‘Important Accessories.zip’ file
-> mysql -u [username] -p nanolims_demo < am_production_demo.sql;
+> mysql -u [username] -p nanolims_demo < nanolims_demo.sql;
 
 Create a new user just for NanoLIMS  to use 
 > CREATE USER 'nanolims’'@'localhost' IDENTIFIED BY '[password]'
@@ -151,7 +151,7 @@ $dbc=@mysqli_connect('localhost','nanolims','[password]','nanolims_demo') or die
 
 Continue onto Create Admin User portion of manual to login and view pre populated projects and samples 
 
-## Live: Import am_production_empty.sql to MYSQL
+## Live: Import nanolims_empty.sql to MYSQL
 Sign into your sql database from your ‘Important Accessories’ directory
 > mysql -u [username] -p
 
@@ -159,7 +159,7 @@ Create a new database
 > CREATE DATABASE nanolims;
 
 Import sql file found in the ‘Important Accessories.zip’ file
-> mysql -u [username] -p nanolims < am_production_empty.sql;
+> mysql -u [username] -p nanolims < nanolims_empty.sql;
 
 Create a new user just for NanoLIMS  to use (only if not created for Demo) 
 > CREATE USER 'nanolims’'@'localhost' IDENTIFIED BY '[password]'
