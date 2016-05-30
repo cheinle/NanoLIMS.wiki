@@ -89,10 +89,11 @@ Choose which columns you would like to display (default ‘All’)
 
 [[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/user/query_samples3.png]]
 
-[[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/user/query_samples4.png]]
 
 Choose if you would like to display the results to the screen or if you would like to download an MS Excel Worksheet
-Optional: Choose to include sensor data, read submission IDs, or User Created Fields
+Optional: Choose to include read submission IDs or User Created Fields
+
+[[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/user/query_samples4.png]]
 
 If you choose to Display to Screen, click on headers to sort your samples by that column. Use Sample Sort Column to correctly sort your samples by number
 
@@ -144,7 +145,7 @@ _Note: all measurements are record to 3 digits and 2 decimal places ex: 999.99_
 
 To update daily data info, select ‘Daily Data’ from main toolbar and select ‘Update Daily Data’. Edit entries as needed, delete sensors, or add more sensors
 
-To query daily data info, select ‘Daily Data’ from main toolbar and select ‘Query Daily Data’ from dropdown. Select date and/ or  location interested in. Option to view all daily data info
+To query daily data info, select ‘Daily Data’ from main toolbar and select ‘Query Daily Data’ from dropdown. Select date and/ or  location interested in. Option to view all daily data info. Note that only sensor information can be viewed here. To view sample and sensor information together, please user the Query Info function
 
 ###Custom Sample Fields
 NanoLIMS currently allows admins to add up to 10 custom numeric entries and 10 custom text entries (free text or dropdown). All numeric entries are of the form 999.99 and are checked for this format.  These can then be populated using the ‘custom fields’ tab on the ‘Insert Samples’ or ‘Update Samples’ forms
