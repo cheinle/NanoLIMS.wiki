@@ -101,7 +101,7 @@ Use Search bar to search samples by information. If you are searching for a word
 
 [[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/user/sample_display.png]]
 
-Data-Dump - If you want to quickly know information about all of the projects, samplers, or sensors, select the option in ‘‘Data Dump’ at the bottom of the ‘Query Info’ page and select submit
+Data-Dump - If you want to quickly know information about all of the projects,locations, samplers, or sensors, select the option in ‘‘Data Dump’ at the bottom of the ‘Query Info’ page and select submit
 
 [[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/user/data_dump.png]]
 
