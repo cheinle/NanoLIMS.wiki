@@ -86,71 +86,85 @@ Open nanolims directory (if not already inside)
 
 Move ‘Important Accessories.zip’ out of webroot
 Contains four files: database_schema.pdf, nanolims_empty.sql, nanolims_demo.sql, and example_connection.txt
-> mv Important Accessories.zip ../../     Or    Ex: > mv Important Accessories.zip /var/www/
+> sudo mv Important Accessories.zip ../../     Or    Ex: > mv Important Accessories.zip /var/www/
 
 Unzip 
-> unzip ../../Important Accessories.zip
+> sudo unzip ../../Important Accessories.zip
 
 # Security - Where To Store Database Connection & Permissions \*
-Store connection to database in file above the document root folder so that it is not exposed to the web (Example of connection is in example_connection.txt)
+### Store connection to database in file above the document root folder so that it is not exposed to the web (Example of connection is in example_connection.txt)
 If you are in your document root folder, change directories to one directory level outside of the document root directory
 > cd ../
+Ex: cd /var/www/
 
 Then make a directory called nanolims_config
-> mkdir nanolims_config 
+> sudo mkdir nanolims_config 
 
-Make a file called connection.txt and copy the contents of ‘example_connection.txt’ to it (we will edit this later)
+Make a file called connection.txt and copy the contents of ‘example_connection.txt’ (stored in the Important Accessories.zip file just unzipped) to it (we will edit this later). Do this by copying the 'example_connection.txt' file from the Important Accessories directory into your nanolims_config folder
+
+> cd /var/www/Important Accessories/
+> sudo cp example_connection.txt /var/www/nanolims_config/connection.txt
+
+Change back to nanolims_config folder
+
+> cd /var/www/nanolims_config/
 
 Ensure read permissions for ‘other’ user on connection.txt
-> chmod o+r connection.txt
+> sudo chmod o+r connection.txt
 
 Find the path to to connection.txt and note it
 >pwd
-Ex: < /var/www/nanolims_config/connection.txt 
+Ex: < /var/www/nanolims_config/
+So full path is /var/www/nanolims_config/connection.txt 
 
 Change back to nanolims folder and edit ‘database_connection.php’
+
+Ex: > cd /var/www/html/nanolims/
 
 Replace ‘include('/my/connection/path/example_connection.txt');’ to the path where your new connection.txt is stored and save
 Ex: include('/var/www/nanolims_config/connection.txt');
 
-Ensure read and write access for the following files for user ‘other’ (Each command assumes you are in nanolims directory):
+### Ensure read and write access for the following files for user ‘other’:
+(Each command assumes you are in nanolims directory)
 
 * /sequencing/sequencing_sample_submission_forms/ , sequencing_form.xlsx, and document_name.xls
 
-> cd /sequencing/sequencing_sample_submission_forms/
-> chmod o+rw document_name.xls
+> cd sequencing/
 > chmod o+rw sequencing_form.xlsx
 
 * /query_sample/document_name.xls
 
-> cd /query_sample/
+> cd query_sample/
 > chmod o+rw document_name.xls
 
 * /labels/document_name.xls
 
-> cd /labels/
+> cd labels/
 > chmod o+rw document_name.xls
 
 _\*assumes you have sudo rights to these folders_
 
 # Upload Database Structure
 ## DEMO:Import nanolims_demo.sql to MYSQL
-Sign into your sql database from your ‘Important Accessories’ directory
+Sign into your sql database from your ‘Important Accessories’ directory (now located one directory outside of document root Ex: /var/www/Important Accessories)
 > mysql -u [username] -p
 
 Create a new database
 > CREATE DATABASE nanolims_demo;
 
 Import sql file found in the ‘Important Accessories.zip’ file
-> mysql -u [username] -p nanolims_demo < nanolims_demo.sql;
+> USE nanolims_demo;
+> source nanolims_demo.sql;
 
 Create a new user just for NanoLIMS  to use 
-> CREATE USER 'nanolims’'@'localhost' IDENTIFIED BY '[password]'
+> CREATE USER 'nanolims'@'localhost' IDENTIFIED BY '[password]'
 
 Grant permissions to user to the new database
 > GRANT INSERT ON nanolims_demo.* TO ‘nanolims’@'localhost’;
 > GRANT SELECT ON nanolims_demo.* TO ‘nanolims’@'localhost’;
 > GRANT UPDATE ON nanolims_demo.* TO ‘nanolims’@'localhost’;
+
+_Make sure ‘ are apostrophe and not backticks_
 
 Reload all privileges
 > FLUSH PRIVILEGES;
@@ -162,25 +176,33 @@ Update connection.txt previously mentioned in ‘Security - Where To Store Datab
 
 $dbc=@mysqli_connect('localhost','nanolims','[password]','nanolims_demo') or die ('Could not connect to the database because:'.mysqli_connect_error());
 
+Go to http://[myipaddress]/[path from document root to nanolims folder]/nanolims/login.php
+Ex: http://localhost/nanolims/login.php 
+
+Login page should now display
+
 Continue onto Create Admin User portion of manual to login and view pre populated projects and samples 
 
 ## Live: Import nanolims_empty.sql to MYSQL
-Sign into your sql database from your ‘Important Accessories’ directory
+Sign into your sql database from your ‘Important Accessories’ directory (now located one directory outside of document root Ex: /var/www/Important Accessories)
 > mysql -u [username] -p
 
 Create a new database
 > CREATE DATABASE nanolims;
 
 Import sql file found in the ‘Important Accessories.zip’ file
-> mysql -u [username] -p nanolims < nanolims_empty.sql;
+> USE nanolims;
+> source nanolims_empty.sql;
 
 Create a new user just for NanoLIMS  to use (only if not created for Demo) 
-> CREATE USER 'nanolims’'@'localhost' IDENTIFIED BY '[password]'
+> CREATE USER 'nanolims'@'localhost' IDENTIFIED BY '[password]'
 
 Grant permissions to user to the new database
 > GRANT INSERT ON nanolims.* TO ‘nanolims’@'localhost’;
 > GRANT SELECT ON nanolims.* TO ‘nanolims’@'localhost’;
 > GRANT UPDATE ON nanolims.* TO ‘nanolims’@'localhost’;
+
+_Make sure ‘ are apostrophe and not backticks_
 
 Reload all privileges
 >FLUSH PRIVILEGES;
@@ -192,10 +214,18 @@ Update connection.txt previously mentioned in ‘Security - Where To Store Datab
 
 $dbc=@mysqli_connect('localhost','nanolims','[password]','nanolims') or die ('Could not connect to the database because:'.mysqli_connect_error());
 
+Go to http://[myipaddress]/[path from document root to nanolims folder]/nanolims/login.php
+Ex: http://localhost/nanolims/login.php 
+
+Login page should now display
+
 Continue onto Create Admin User portion of manual to login and view pre populated projects and samples 
 
 # Creating Admin User	
-In your web browser go to http://youripaddress.com/login.php and select ‘Create an account’ 
+In your web browser go to http://[myipaddress]/[path from document root to nanolims folder]/nanolims/login.php 
+Ex: http://localhost/nanolims/login.php 
+
+Select ‘Create an account’ 
 
 [[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/admin/create_an_account.png]]
 
@@ -205,6 +235,8 @@ Enter account details and check the checkbox ‘Sign-Up As System Admin’
 
 
 If you are the first user in the database you are now the system admin and also the only user. All other new users,including any new alternative system admin, will follow the same steps but an email approval will be sent to you to activate their accounts. 
+
+Please check junk mail and spam filters for registration emails sent by server. For first user, email will not be sent. Please proceed to sign in. 
 
 Alternatively, admins can create new users in the webUI using the ‘Add Users’ feature under ‘Admin Tools’
 
