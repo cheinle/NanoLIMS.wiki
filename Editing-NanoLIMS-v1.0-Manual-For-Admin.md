@@ -60,12 +60,25 @@ If stored in a subdirectory of document root directory, set path to these files 
 
 [[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/admin/path_to_webroot.png]]
 
+> cd nanolims
+> vi login.php
+
+_If using vi editor, type 'i' to begin editing document. Change variable $path_in_webroot , save and exit using [esc] : wq [enter]_
+
 [[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/admin/path.PNG]]
+
+> vi path.php
+
+_If using vi editor, type 'i' to begin editing document. Change variable $logout_path, save and exit using [esc] : wq [enter]_
 
 Change $site_url in password_rest/forgot_passwordck.php to your domain name. This is used to create email to send to user for re-setting password.  
 Ex: $site_url = “[domain name of my website]/password_reset/”;
 
 [[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/admin/site_url.png]]
+
+>  vi password_reset/forgot_passwordck.php
+
+_If using vi editor, type 'i' to begin editing document. Change variable for $site_url save and exit using [esc] : wq [enter]_
 
 
 ### Separate ‘Important Accessories.zip’ from files and remove from webroot
