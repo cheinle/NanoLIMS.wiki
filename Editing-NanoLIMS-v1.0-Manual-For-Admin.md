@@ -82,7 +82,7 @@ _If using vi editor, type 'i' to begin editing document. Change variable for $si
 
 
 ### Separate ‘Important Accessories.zip’ from files and remove from webroot
-Open nanolims directory
+Open nanolims directory (if not already inside)
 
 Move ‘Important Accessories.zip’ out of webroot
 Contains four files: database_schema.pdf, nanolims_empty.sql, nanolims_demo.sql, and example_connection.txt
