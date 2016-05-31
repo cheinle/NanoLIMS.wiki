@@ -89,7 +89,7 @@ Contains four files: database_schema.pdf, nanolims_empty.sql, nanolims_demo.sql,
 > mv Important Accessories.zip ../../     Or    Ex: > mv Important Accessories.zip /var/www/
 
 Unzip 
-> unzip Important Accessories.zip
+> unzip ../../Important Accessories.zip
 
 # Security - Where To Store Database Connection & Permissions \*
 Store connection to database in file above the document root folder so that it is not exposed to the web (Example of connection is in example_connection.txt)
