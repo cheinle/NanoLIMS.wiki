@@ -370,10 +370,13 @@ Press the Update button
 Admins can delete options to any dropdown option used for sample entry by changing their visibility in the database. This option may be used if an option is no longer being used and should not be chosen. Updates to visibility will remove the option from being chosen but does not change any sample entries which have been entered with the option that is being removed. 
 _Note: Any option that is ‘deleted’ can be made visible again if needed by selecting ‘Option 2: Make Visible’_
 
-Select ‘Admin Tools’ and then select ‘Change Visibility’’ from the dropdown
-Choose desired table to update from the Table Name dropdown (ex: Media Type)
-Select the entry that you would like to delete
-Press the Delete button
+Select ‘Admin Tools’ and then select ‘Change Visibility’’ from the dropdown  
+
+Choose desired table to update from the Table Name dropdown (ex: Media Type)  
+
+Select the entry that you would like to delete  
+
+Press the Delete button  
 
 [[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/admin/change_visibility.png]]
 
@@ -382,10 +385,14 @@ Admins can add custom fields to record custom information about their samples
 
 NanoLIMS currently allows admins to add up to 10 custom numeric entries and 10 custom text entries (free text or dropdown). All numeric entries are of the form 999.99 and are checked for this format
 
-To create a custom field
-Enter a Label Name (include units if needed)
-Select Field Type (Numeric Input, Text Input, or Text Dropdown)
-If Text Dropdown, enter dropdown options seperated by semi-colon in ‘Enter Dropdown Options’
+To create a custom field:    
+
+Enter a Label Name (include units if needed)  
+
+Select Field Type (Numeric Input, Text Input, or Text Dropdown)  
+
+If Text Dropdown, enter dropdown options seperated by semi-colon in ‘Enter Dropdown Options’  
+
 Select if the new field is to be required input for each sample. 
 
 _**Created Fields can be edited and visibility changed using the ‘Update Dropdown Options’ and ‘Change Visibility’ functions as noted above_
