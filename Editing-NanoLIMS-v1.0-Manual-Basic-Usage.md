@@ -235,16 +235,16 @@ _Note: If you do not see the correct options under ‘Database Submitted To’ o
 
 [[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/user/seq_sub.png]]
 
-_Note: the sequencing submission ids and forms were built specifically for the current SCELSE lab needs
+_Note: the sequencing submission ids and forms were built specifically for the current SCELSE lab needs_
 
-Sample submission forms are currently output using the current Genologics Clarity LIMS formatting for upload to our sequencing core. At the moment this cannot be altered by the user, but information can be trimmed from the current spreadsheet and used for the users’ own purposes
+_Sample submission forms are currently output using the current Genologics Clarity LIMS formatting for upload to our sequencing core. At the moment this cannot be altered by the user, but information can be trimmed from the current spreadsheet and used for the users’ own purposes_
 
-Sequence names generated are with the following name generation to easily parse out samples from other samples sequenced in the same batch
+_Sequence names generated are with the following name generation to easily parse out samples from other samples sequenced in the same batch_
 
-Ex: Project Name Abbreviation-Sample Number-Sequencing type-#of submissions_
+_Ex: Project Name Abbreviation-Sample Number-Sequencing type-#of submissions_
 
 
-Fill out form
+### Fill out form
 
 _Note: if you do not see the desired information in each dropdown, please have the Admin add it_
 
