@@ -36,7 +36,7 @@ _CAUTION: It is advised to update sample entry with new sample information using
 	
 Pooling Samples - Users can currently only pool up to 6 samplers. Pooling is only set up to create a new sample for DNA extraction. If samples which have DNA extraction info are pooled, no old DNA extraction info will be moved to the new sample. Samples can belong to multiple pools. 
 
-At this time, pools cannot be edited in the web user interface to add or remove samples.
+At this time, pools cannot be edited in the web user interface to add or remove samples.  
 Admin would need to add or remove sample from pool by searching for new pooled samples name in ‘pooled_sample_lookup’ and either removing the row with the desire combination of new sample name and old sample name (a member of the pool) or creating a new row with the desired new sample name and the old sample name (the new member of the pool).
 
 Notes for each pooled sample member would need to be manually updated as well as their ‘part of pool’ flag
