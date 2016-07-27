@@ -71,7 +71,7 @@ _If using vi editor, type 'i' to begin editing document. Change variable $path_i
 
 _If using vi editor, type 'i' to begin editing document. Change variable $logout_path, save and exit using [esc] : wq [enter]_
 
-Change $site_url in password_rest/forgot_passwordck.php to your domain name (www.example.com) or host ip address. This is used to create email to send to user for re-setting password.  
+Change $site_url in password_reset/forgot_passwordck.php to your domain name (www.example.com) or host ip address. This is used to create email to send to user for re-setting password.  
 Ex: $site_url = “[domain name of my website or host ip address]/password_reset/”;
 
 [[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/admin/site_url.png]]
@@ -85,6 +85,7 @@ _If using vi editor, type 'i' to begin editing document. Change variable for $si
 Open nanolims directory (if not already inside)
 
 Move ‘Important Accessories.zip’ out of webroot
+
 Contains four files: database_schema.pdf, nanolims_empty.sql, nanolims_demo.sql, and example_connection.txt
 > sudo mv Important Accessories.zip ../../     Or    Ex: > mv Important Accessories.zip /var/www/
 
