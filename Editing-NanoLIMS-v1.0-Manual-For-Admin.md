@@ -71,8 +71,8 @@ _If using vi editor, type 'i' to begin editing document. Change variable $path_i
 
 _If using vi editor, type 'i' to begin editing document. Change variable $logout_path, save and exit using [esc] : wq [enter]_
 
-Change $site_url in password_rest/forgot_passwordck.php to your domain name. This is used to create email to send to user for re-setting password.  
-Ex: $site_url = “[domain name of my website]/password_reset/”;
+Change $site_url in password_rest/forgot_passwordck.php to your domain name (www.example.com) or host ip address. This is used to create email to send to user for re-setting password.  
+Ex: $site_url = “[domain name of my website or host ip address]/password_reset/”;
 
 [[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/admin/site_url.png]]
 
@@ -132,9 +132,9 @@ Ex: include('/var/www/nanolims_config/connection.txt');
 > cd sequencing/
 > chmod o+rw sequencing_form.xlsx
 
-* /query_sample/document_name.xls
+* /query_samples/document_name.xls
 
-> cd query_sample/
+> cd query_samples/
 > chmod o+rw document_name.xls
 
 * /labels/document_name.xls
@@ -157,12 +157,12 @@ Import sql file found in the ‘Important Accessories.zip’ file
 > source nanolims_demo.sql;
 
 Create a new user just for NanoLIMS  to use 
-> CREATE USER 'nanolims'@'localhost' IDENTIFIED BY '[password]'
+> CREATE USER 'nanolims'@'localhost' IDENTIFIED BY '[password]';
 
 Grant permissions to user to the new database
-> GRANT INSERT ON nanolims_demo.* TO ‘nanolims’@'localhost’;
-> GRANT SELECT ON nanolims_demo.* TO ‘nanolims’@'localhost’;
-> GRANT UPDATE ON nanolims_demo.* TO ‘nanolims’@'localhost’;
+> GRANT INSERT ON nanolims_demo.* TO ‘nanolims’@‘localhost’;
+> GRANT SELECT ON nanolims_demo.* TO ‘nanolims’@‘localhost’;
+> GRANT UPDATE ON nanolims_demo.* TO ‘nanolims’@‘localhost’;
 
 _Make sure ‘ are apostrophe and not backticks_
 
