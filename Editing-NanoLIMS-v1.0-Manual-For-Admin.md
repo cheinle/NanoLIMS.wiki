@@ -86,7 +86,7 @@ Open nanolims directory (if not already inside)
 
 Move ‘Important Accessories.zip’ out of webroot
 
-Contains four files: database_schema.pdf, nanolims_empty.sql, nanolims_demo.sql, and example_connection.txt
+Zip file contains four files: database_schema.pdf, nanolims_empty.sql, nanolims_demo.sql, and example_connection.txt
 > sudo mv Important Accessories.zip ../../     Or    Ex: > mv Important Accessories.zip /var/www/
 
 Unzip 
@@ -154,16 +154,19 @@ Create a new database
 > CREATE DATABASE nanolims_demo;
 
 Import sql file found in the ‘Important Accessories.zip’ file
-> USE nanolims_demo;
+> USE nanolims_demo;  
+
 > source nanolims_demo.sql;
 
 Create a new user just for NanoLIMS  to use 
 > CREATE USER 'nanolims'@'localhost' IDENTIFIED BY '[password]';
 
 Grant permissions to user to the new database
-> GRANT INSERT ON nanolims_demo.* TO ‘nanolims’@‘localhost’;
-> GRANT SELECT ON nanolims_demo.* TO ‘nanolims’@‘localhost’;
-> GRANT UPDATE ON nanolims_demo.* TO ‘nanolims’@‘localhost’;
+> GRANT INSERT ON nanolims_demo.* TO ‘nanolims’@‘localhost’;  
+
+> GRANT SELECT ON nanolims_demo.* TO ‘nanolims’@‘localhost’;  
+
+> GRANT UPDATE ON nanolims_demo.* TO ‘nanolims’@‘localhost’;  
 
 _Make sure ‘ are apostrophe and not backticks_
 
@@ -177,7 +180,8 @@ Update connection.txt previously mentioned in ‘Security - Where To Store Datab
 
 $dbc=@mysqli_connect('localhost','nanolims','[password]','nanolims_demo') or die ('Could not connect to the database because:'.mysqli_connect_error());
 
-Go to http://[myipaddress]/[path from document root to nanolims folder]/nanolims/login.php
+Go to http://[myipaddress]/[path from document root to nanolims folder]/nanolims/login.php  
+
 Ex: http://localhost/nanolims/login.php 
 
 Login page should now display
@@ -192,16 +196,19 @@ Create a new database
 > CREATE DATABASE nanolims;
 
 Import sql file found in the ‘Important Accessories.zip’ file
-> USE nanolims;
+> USE nanolims;  
+
 > source nanolims_empty.sql;
 
 Create a new user just for NanoLIMS  to use (only if not created for Demo) 
 > CREATE USER 'nanolims'@'localhost' IDENTIFIED BY '[password]'
 
 Grant permissions to user to the new database
-> GRANT INSERT ON nanolims.* TO ‘nanolims’@'localhost’;
-> GRANT SELECT ON nanolims.* TO ‘nanolims’@'localhost’;
-> GRANT UPDATE ON nanolims.* TO ‘nanolims’@'localhost’;
+> GRANT INSERT ON nanolims.* TO ‘nanolims’@'localhost’;  
+
+> GRANT SELECT ON nanolims.* TO ‘nanolims’@'localhost’;  
+
+> GRANT UPDATE ON nanolims.* TO ‘nanolims’@'localhost’;  
 
 _Make sure ‘ are apostrophe and not backticks_
 
@@ -215,7 +222,8 @@ Update connection.txt previously mentioned in ‘Security - Where To Store Datab
 
 $dbc=@mysqli_connect('localhost','nanolims','[password]','nanolims') or die ('Could not connect to the database because:'.mysqli_connect_error());
 
-Go to http://[myipaddress]/[path from document root to nanolims folder]/nanolims/login.php
+Go to http://[myipaddress]/[path from document root to nanolims folder]/nanolims/login.php  
+
 Ex: http://localhost/nanolims/login.php 
 
 Login page should now display
@@ -273,25 +281,32 @@ Select ‘Add Freezer/Drawer’ from dropdown
 
 [[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/admin/freezer.png]]
 
-To add Freezer Names
-Select ‘Add Freezers’ from dropdown
-Enter Freezer name in ‘New Freezer Name’ input
+### To add Freezer Names  
+Select ‘Add Freezers’ from dropdown  
+
+Enter Freezer name in ‘New Freezer Name’ input  
+
 Click ‘Submit Button
 
 [[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/admin/freezer2.png]]
 
 
-To add Drawer Names
-Select ‘Add Drawers’ from dropdown
-Enter Drawer name in ‘New Drawer Name’ input
+### To add Drawer Names
+Select ‘Add Drawers’ from dropdown  
+
+Enter Drawer name in ‘New Drawer Name’ input  
+
 Click ‘Submit Button
 
 [[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/admin/drawer.png]]
 
-To link Drawers to Freezers
-Select ‘Connect Drawers To Freezers’ from dropdown
-Select a Freezer Name from ‘Pick A Freezer’ dropdown for which you would like to link specific drawers to
-Select a Drawer Name from ‘Pick A Freezer’ dropdown for which you would like to assiciate with the above named freezer
+### To link Drawers to Freezers
+Select ‘Connect Drawers To Freezers’ from dropdown  
+
+Select a Freezer Name from ‘Pick A Freezer’ dropdown for which you would like to link specific drawers to  
+
+Select a Drawer Name from ‘Pick A Freezer’ dropdown for which you would like to assiciate with the above named freezer  
+
 Click Submit button. Repeat as needed
 
 [[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/admin/freezer_drawer.png]]
@@ -299,10 +314,11 @@ Click Submit button. Repeat as needed
 # Set-up Sample Types
 Select ‘Add Sample Type’ from ‘Admin Tools’ on the main toolbar
 
-Fill in form. Note that Sample Type ID will be used to build the unique sample names ([YYYY/MM/DD][Project Name][Sample Type][3-digit sample number]). This allows the user to quickly identify which sample type it is.
-For example:
-Sample Type Name: Fungal
-Sample Type ID: F
+Fill in form. Note that Sample Type ID will be used to build the unique sample names ([YYYY/MM/DD][Project Name][Sample Type][3-digit sample number]). This allows the user to quickly identify which sample type it is.  
+
+For example:  
+Sample Type Name: Fungal  
+Sample Type ID: F  
 
 Sample Name: 2015/10/21MyFirstProjectF001
 
