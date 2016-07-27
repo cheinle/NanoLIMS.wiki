@@ -235,17 +235,18 @@ _Note: If you do not see the correct options under ‘Database Submitted To’ o
 
 [[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/user/seq_sub.png]]
 
-Note: the sequencing submission ids and forms were built specifically for the current SCELSE lab needs
-
-Fill out form
-
-Sequence names generated are with the following name generation to easily parse out samples from other samples sequenced in the same batch
-
-Ex: Project Name Abbreviation-Sample Number-Sequencing type-#of submissions
+_Note: the sequencing submission ids and forms were built specifically for the current SCELSE lab needs
 
 Sample submission forms are currently output using the current Genologics Clarity LIMS formatting for upload to our sequencing core. At the moment this cannot be altered by the user, but information can be trimmed from the current spreadsheet and used for the users’ own purposes
 
-Note: if you do not see the desired information in each dropdown, please have the Admin add it 
+Sequence names generated are with the following name generation to easily parse out samples from other samples sequenced in the same batch
+
+Ex: Project Name Abbreviation-Sample Number-Sequencing type-#of submissions_
+
+
+Fill out form
+
+_Note: if you do not see the desired information in each dropdown, please have the Admin add it_
 
 Select Information from dropdown to build your form
 
@@ -255,7 +256,7 @@ Populate cells in ‘Choose Form’
 
 If Volume of Aliquot (uL) is unknown the user can leave this blank or choose 0
 
-SequencingID is the base ID in the database that is used to build the current project name. It is an abbreviation of the project name plus the sample number
+SequencingID is the base ID in the database that is used to build the current project name. It is an abbreviation of the project name plus the sample number. There should be no need to edit this information here. 
 
 [[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/user/seq_sub2.png]]
 
