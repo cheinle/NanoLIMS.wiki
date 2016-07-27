@@ -18,16 +18,16 @@
 # Install Apache MySQL and PHP
 NanoLIMS tested using XAMPP on Windows 7 & 8 and LAMPP stack on CentOS release 6.6 (Final)
 
-Development: XAMPP v3.2.1 - Apache 2.4.10, MySQL 5.6.20, PHP 5.5.15, phpmyadmin 4.2.7.1
-Production: LAMPP - Apache 2.2.15 , MySQL 5.5.43, PHP 5.5.25, phpmyadmin 4.4.9
+Development: XAMPP v3.2.1 - Apache 2.4.10, MySQL 5.6.20, PHP 5.5.15, phpmyadmin 4.2.7.1  
+Production: LAMPP - Apache 2.2.15 , MySQL 5.5.43, PHP 5.5.25, phpmyadmin 4.4.9  
 
 _\*assumes mail feature is set up in php configurations (used for password reset, project name approval requests, and user registration)_
 
 _\*\*for tutorial on installing LAMPP stacks for your specific OS, search for ‘install LAMP stack on [my os]’ in your web browser. Digital Ocean often has good step by step instructions_
 
-# Download Files From Github
-Grab zip file of the NanoLIMS repository from Github
-Open your web browser and go to https://github.com/cheinle/NanoLIMS
+# Download Files From Github  
+Grab zip file of the NanoLIMS repository from Github  
+Open your web browser and go to https://github.com/cheinle/NanoLIMS  
 
 Click on the green ‘Clone or download’ button on the right hand side of the page and choose to ‘Download Zip’. You should now have a file called - ‘NanoLIMS-master.zip’. Move this file to an easily accessible place. For our example we will place on our desktop
 
