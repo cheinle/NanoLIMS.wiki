@@ -25,7 +25,7 @@ Fill Out Form and check optional checkbox if requesting to be added as an admin
 An email will be sent to admin notifying them of your request. Admin will activate your account and manually email you back once the account has been activated
 
 #Request Project Name
-Select ‘Add a New Project’ under the ‘Setting Up a New Project?’ button on the home screen. Alternatively, select ‘Add Project Name For Approval’ under the ‘Update Sample Fields’ in the main toolbar
+Select ‘Add a New Project’ under the ‘Setting Up a New Project?’ button on the home screen. Alternatively, select ‘Add   Project Name For Approval’ under the ‘Update Sample Fields’ in the main toolbar
 
 [[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/user/project.png]]
 
@@ -41,7 +41,7 @@ An email will be sent to the admin notifying them of your request. The admin wil
 
 
 # Populate Dropdown Options
-Dropdown options can be added to for sample entry (Ex: Add media TSA to dropdown for media type)
+Dropdown options can be added to for sample entry (Ex: Add media TSA to dropdown for media type)  
 Select ‘Update Sample Fields’ from toolbar -
 
 Add Samplers/ Add Analysis/ Add DNA Extraction Kit/  Add Media Typ  /Add Sampling Location/ Add Sampling Relative Location/ Add New Sensor
@@ -68,8 +68,10 @@ Click on alternate tabs to fill in remaining info for sample. Please note that s
 [[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/user/insert_samples3.png]]
 
 # Updating Samples
-Select ‘Sample Management’ from toolbar. Select ‘Update Sample’ from dropdown menu
-Populate field with sample name and click ‘Lookup’
+Select ‘Sample Management’ from toolbar. Select ‘Update Sample’ from dropdown menu 
+
+Populate field with sample name and click ‘Lookup’  
+
 Edit desired fields and click ‘Update’ button
 
 [[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/user/update_samples.png]]
@@ -77,7 +79,9 @@ Edit desired fields and click ‘Update’ button
 [[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/user/update_samples2.png]]
 
 # Query Info
-Select ‘Query Info’ from toolbar. Select ‘Query Sample Info’ from dropdown menu
+Select ‘Query Info’ from toolbar  
+
+Select ‘Query Sample Info’ from dropdown menu
 
 [[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/user/query_samples.png]]
 
@@ -90,7 +94,7 @@ Choose which columns you would like to display (default ‘All’)
 [[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/user/query_samples3.png]]
 
 
-Choose if you would like to display the results to the screen or if you would like to download an MS Excel Worksheet
+Choose if you would like to display the results to the screen or if you would like to download an MS Excel Worksheet  
 Optional: Choose to include read submission IDs or User Created Fields
 
 [[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/user/query_samples4.png]]
@@ -113,27 +117,34 @@ Option available to bulk update samples:
 * Update & View Read Submission IDs
 * User Created Fields
 
-Select ‘Query  Info’ from main toolbar
-Select ‘Query Sample Info’ from dropdown
+Select ‘Query  Info’ from main toolbar  
+ 
+Select ‘Query Sample Info’ from dropdown  
+
 Select batch of samples to update by using Select Dates or Select Field to Query Samples
 
 [[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/user/bulk_update.png]]
 
 _Note: This will narrow down the numbers of samples to select from to update. Only samples which have a check are updated_
 
-Select Bulk Action
+Select Bulk Action  
+
 Click Submit
 
 [[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/user/storage_bulk_update.png]]
 
-Fill out information and click button to update
+Fill out information and click button to update  
+
 Only samples which have a check will be updated
 
 # Add Custom Info
 ###Daily Data
-Users can record custom daily sampling info based on date and location
-Select ‘Daily Data’ from main toolbar
-Select ‘Add Daily Data’ from dropdown menu
+Users can record custom daily sampling info based on date and location  
+
+Select ‘Daily Data’ from main toolbar  
+
+Select ‘Add Daily Data’ from dropdown menu  
+
 Fill out form
 * Choose which date and location the user is adding the information for 
 * Select the number of sensors being recorded for that entire date and location
@@ -153,11 +164,13 @@ NanoLIMS currently allows admins to add up to 10 custom numeric entries and 10 c
 [[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/user/custom_sample_entry.PNG]]
 
 # Pooling Samples
-If you are pooling raw samples for processing, add the multiple samplers used when entering the sample into the database
+### Pooling Raw Samples
+If you are pooling raw samples for processing, do this by adding multiple samplers used when entering the multiple samples as a single sample into the database
 
 [[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/user/raw_pooling.png]]
 
-If you are pooling samples that are already entered into the database for DNA extraction, these samples will need be assigned new sample numbers 
+### Pooling DNA extractions
+If you are pooling samples that are already entered into the database for DNA extraction, these samples will need be assigned new sample number 
 
 [[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/user/dna_pooling.png]]
 
@@ -167,7 +180,8 @@ Select ‘Create Sample Pools’ from dropdown
 
 Enter date, project name and pooling type
 
-Select number of samples the user wishes to pool
+Select number of samples the user wishes to pool  
+
 Enter each sample name to be pooled
 
 A note with the sample names included in the pool with be put in the note section of the new sample created
@@ -178,12 +192,17 @@ Old samples can not longer be edited and will block you from doing so
 
 _Warning: At this time, pools cannot be edited.Final pooled sample can also have pooled options changed to other options. Samplers of pooled samples have a start and end time of 01:00:00_
 
-To Query pooled raw samples, follow same instructions as querying samples. View multiple samplers used in the dropdown residing in the ‘samplers’ column
+### To Query Pooled Raw Samples
+Follow same instructions as querying samples. View multiple samplers used in the dropdown residing in the ‘samplers’ column
 
-To query pooled samples for DNA extraction
-Select ‘Query Info’ from main toolbar
-Select “Query Pooled Sample Info’ from the dropdown
-Select Date and/or sample name or display all 
+### To Query Pooled Samples for DNA Extraction  
+
+Select ‘Query Info’ from main toolbar  
+
+Select “Query Pooled Sample Info’ from the dropdown  
+
+Select Date and/or sample name or display all  
+
 Click Submit
 
 [[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/user/query_pooling.png]]
@@ -193,12 +212,18 @@ Click on sample name you wish to view to expand pooling information
 [[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/user/query_pooling2.png]]
 
 # Recording Read Submissions
-Select ‘Query Info’ from the main toolbar
-Select ‘Query Sample Info’ from dropdown
-Choose the date and/or field you would like to query your samples by
-Select ‘Bulk Insert For Read Submission IDs’ or ‘Bulk Update For Read Submission IDs’ under ‘Bulk Action’
-Press ‘Submit’
-Fill out form. Ensure that the samples you would like to update have the checkbox next to them checkmarked
+Select ‘Query Info’ from the main toolbar  
+
+Select ‘Query Sample Info’ from dropdown  
+
+Choose the date and/or field you would like to query your samples by  
+
+Select ‘Bulk Insert For Read Submission IDs’ or ‘Bulk Update For Read Submission IDs’ under ‘Bulk Action’  
+
+Press ‘Submit’  
+
+Fill out form. Ensure that the samples you would like to update have the checkbox next to them checkmarked  
+
 To view past read submissions, see Query Info and choose ‘Bulk Update AND View For Read Submission IDs’
 
 [[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/user/read_submission.png]]
@@ -206,7 +231,7 @@ To view past read submissions, see Query Info and choose ‘Bulk Update AND View
 _Note: If you do not see the correct options under ‘Database Submitted To’ or ‘Type Of Experiment Submitted, ask Admin to update under ‘Admin Tools’ -> ‘Add Dropdown options’ and choose table names ‘Read Subm Database’ or ‘Read Subm Exp Types’_
 
 # Recording and Viewing Sequencing Submission Info
-Recording
+### Recording
 
 [[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/user/seq_sub.png]]
 
@@ -236,9 +261,12 @@ SequencingID is the base ID in the database that is used to build the current pr
 
 Click link to download xls sheet for submission to sequencing center
 
-View past submission info
-Select ‘Sequencing Submission Info’ from main toolbar
-Select ‘View Past Submission’ from dropdown
+### View past submission info  
+
+Select ‘Sequencing Submission Info’ from main toolbar  
+
+Select ‘View Past Submission’ from dropdown  
+
 Make Selection by Date and/or Project Name or Display All
 
 [[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/user/query_seq_sub.png]]
@@ -252,12 +280,17 @@ To confirm that sequencing results have been received by user, click link next t
 # Label Making
 Currently users are able to export xls sheet for use by any label making software that will use an xls sheet. NanoLIMS exports entire database of samples with the following information - sample name, start  date/time, project name, sample type, and sample number
 
-Select ‘Label Prep’ from main toolbar
-Select ‘Download to MS Excel worksheet’
-Click Submit
+Select ‘Label Prep’ from main toolbar  
+
+Select ‘Download to MS Excel worksheet’  
+
+Click Submit  
+
 Click on ‘Click To Download’ link
 
 # FAQ
-FAQ can be found on the main toolbar as ‘FAQ’
-FAQ can be edited by admin in FAQ.php
+FAQ can be found on the main toolbar as ‘FAQ’  
+
+FAQ can be edited by admin in FAQ.php  
+
 FAQ will come with a few basic questions but will need to be updated to suit the user's own lab needs 
