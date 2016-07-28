@@ -145,7 +145,7 @@ Ex: include('/var/www/nanolims_config/connection.txt');
 
 # Upload Database Structure
 ## DEMO:Import nanolims_demo.sql to MYSQL
-Sign into your sql database from your ‘Important Accessories’ directory (now located one directory outside of document root Ex: /var/www/Important Accessories)
+Sign into your sql database from your ‘Important Accessories’ directory using either your mysql root user or an admin user with full privileges (now located one directory outside of document root Ex: /var/www/Important Accessories)
 > mysql -u [username] -p
 
 Create a new database
@@ -187,7 +187,7 @@ Login page should now display
 Continue onto Create Admin User portion of manual to login and view pre populated projects and samples 
 
 ## Live: Import nanolims_empty.sql to MYSQL
-Sign into your sql database from your ‘Important Accessories’ directory (now located one directory outside of document root Ex: /var/www/Important Accessories)
+Sign into your sql database from your ‘Important Accessories’ directory using either your mysql root user or an admin user with full privileges (now located one directory outside of document root Ex: /var/www/Important Accessories)
 > mysql -u [username] -p
 
 Create a new database
