@@ -221,7 +221,7 @@ _Do to differences in copy/paste functions to MYSQL, ensure ‘ are all apostrop
 Reload all privileges
 >FLUSH PRIVILEGES;
 
-Check Grants were successful 
+Check grants were successful 
 > SHOW GRANTS FOR 'nanolims'@'localhost';  
 
 Should see: 
