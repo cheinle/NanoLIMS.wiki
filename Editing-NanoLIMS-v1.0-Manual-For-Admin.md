@@ -159,17 +159,31 @@ Import sql file found in the ‘Important Accessories.zip’ file
 Create a new user just for NanoLIMS  to use 
 > CREATE USER 'nanolims'@'localhost' IDENTIFIED BY '[password]';
 
-Grant permissions to user to the new database
-> GRANT INSERT ON nanolims_demo.* TO ‘nanolims’@‘localhost’;  
+Grant permissions to user to the new database  
+> GRANT INSERT ON nanolims_demo.* TO 'nanolims'@'localhost';  
 
-> GRANT SELECT ON nanolims_demo.* TO ‘nanolims’@‘localhost’;  
+> GRANT SELECT ON nanolims_demo.* TO 'nanolims'@'localhost';   
 
-> GRANT UPDATE ON nanolims_demo.* TO ‘nanolims’@‘localhost’;  
+> GRANT UPDATE ON nanolims_demo.* TO 'nanolims'@'localhost';    
 
-_Make sure ‘ are apostrophe and not backticks_
+_Do to differences in copy/paste functions to MYSQL, ensure ‘ are all apostrophe or all single quotes (and not backticks)_
 
 Reload all privileges
-> FLUSH PRIVILEGES;
+> FLUSH PRIVILEGES;  
+
+Check Grants were successful 
+> SHOW GRANTS FOR 'nanolims'@'localhost';  
+
+Should see: 
+
+mysql> SHOW GRANTS FOR 'nanolims'@'localhost';
++---------------------------------------------------------------------------+
+| Grants for nanolims@localhost                                             |
++---------------------------------------------------------------------------+
+| GRANT USAGE ON *.* TO 'nanolims'@'localhost'                              |
+| GRANT INSERT,SELECT,UPDATE ON `nanolims_demo`.* TO 'nanolims'@'localhost' |
++---------------------------------------------------------------------------+
+
 
 Exit MySQL
 > exit
@@ -199,19 +213,33 @@ Import sql file found in the ‘Important Accessories.zip’ file
 > source nanolims_empty.sql;
 
 Create a new user just for NanoLIMS  to use (only if not created for Demo) 
-> CREATE USER 'nanolims'@'localhost' IDENTIFIED BY '[password]'
+> CREATE USER 'nanolims'@'localhost' IDENTIFIED BY '[password]'  
 
-Grant permissions to user to the new database
-> GRANT INSERT ON nanolims.* TO ‘nanolims’@'localhost’;  
+Grant permissions to user to the new database  
+> GRANT INSERT ON nanolims.* TO 'nanolims'@'localhost';  
 
-> GRANT SELECT ON nanolims.* TO ‘nanolims’@'localhost’;  
+> GRANT SELECT ON nanolims.* TO 'nanolims'@'localhost'; 
 
-> GRANT UPDATE ON nanolims.* TO ‘nanolims’@'localhost’;  
+> GRANT UPDATE ON nanolims.* TO 'nanolims'@'localhost'; 
 
-_Make sure ‘ are apostrophe and not backticks_
+_Do to differences in copy/paste functions to MYSQL, ensure ‘ are all apostrophe or all single quotes (and not backticks)_
+
 
 Reload all privileges
 >FLUSH PRIVILEGES;
+
+Check Grants were successful 
+> SHOW GRANTS FOR 'nanolims'@'localhost';  
+
+Should see: 
+
+mysql> SHOW GRANTS FOR 'nanolims'@'localhost';
++---------------------------------------------------------------------------+
+| Grants for nanolims@localhost                                             |
++---------------------------------------------------------------------------+
+| GRANT USAGE ON *.* TO 'nanolims'@'localhost'                              |
+| GRANT INSERT,SELECT,UPDATE ON `nanolims`.* TO 'nanolims'@'localhost'      |
++---------------------------------------------------------------------------+
 
 Exit MySQL
 > exit
