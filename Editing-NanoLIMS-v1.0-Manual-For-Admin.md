@@ -171,19 +171,12 @@ _Do to differences in copy/paste functions to MYSQL, ensure ‘ are all apostrop
 Reload all privileges
 > FLUSH PRIVILEGES;  
 
-Check Grants were successful 
+Check grants were successful 
 > SHOW GRANTS FOR 'nanolims'@'localhost';  
 
 Should see: 
 
-mysql> SHOW GRANTS FOR 'nanolims'@'localhost';
-+---------------------------------------------------------------------------+  
-| Grants for nanolims@localhost                                             |  
-+---------------------------------------------------------------------------+  
-| GRANT USAGE ON *.* TO 'nanolims'@'localhost'                              |  
-| GRANT INSERT,SELECT,UPDATE ON `nanolims_demo`.* TO 'nanolims'@'localhost' |  
-+---------------------------------------------------------------------------+  
-
+[[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/admin/grant_nanolims_demo.png]]
 
 Exit MySQL
 > exit
@@ -233,13 +226,7 @@ Check Grants were successful
 
 Should see: 
 
-mysql> SHOW GRANTS FOR 'nanolims'@'localhost';
-+---------------------------------------------------------------------------+  
-| Grants for nanolims@localhost                                             |  
-+---------------------------------------------------------------------------+  
-| GRANT USAGE ON *.* TO 'nanolims'@'localhost'                              |  
-| GRANT INSERT,SELECT,UPDATE ON `nanolims`.* TO 'nanolims'@'localhost'      |  
-+---------------------------------------------------------------------------+  
+[[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/admin/grant_nanolims.png]]
 
 Exit MySQL
 > exit
