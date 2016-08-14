@@ -176,7 +176,7 @@ Check grants were successful
 
 Should see: 
 
-[[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/admin/grant_nanolims_demo.png]]
+[[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/admin/grant_nanolims_demo.PNG]]
 
 Exit MySQL
 > exit
@@ -226,7 +226,7 @@ Check Grants were successful
 
 Should see: 
 
-[[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/admin/grant_nanolims.png]]
+[[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/admin/grant_nanolims.PNG]]
 
 Exit MySQL
 > exit
