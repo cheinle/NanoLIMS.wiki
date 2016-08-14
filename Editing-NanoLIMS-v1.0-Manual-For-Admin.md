@@ -177,12 +177,12 @@ Check Grants were successful
 Should see: 
 
 mysql> SHOW GRANTS FOR 'nanolims'@'localhost';
-+---------------------------------------------------------------------------+
-| Grants for nanolims@localhost                                             |
-+---------------------------------------------------------------------------+
-| GRANT USAGE ON *.* TO 'nanolims'@'localhost'                              |
-| GRANT INSERT,SELECT,UPDATE ON `nanolims_demo`.* TO 'nanolims'@'localhost' |
-+---------------------------------------------------------------------------+
++---------------------------------------------------------------------------+  
+| Grants for nanolims@localhost                                             |  
++---------------------------------------------------------------------------+  
+| GRANT USAGE ON *.* TO 'nanolims'@'localhost'                              |  
+| GRANT INSERT,SELECT,UPDATE ON `nanolims_demo`.* TO 'nanolims'@'localhost' |  
++---------------------------------------------------------------------------+  
 
 
 Exit MySQL
@@ -234,12 +234,12 @@ Check Grants were successful
 Should see: 
 
 mysql> SHOW GRANTS FOR 'nanolims'@'localhost';
-+---------------------------------------------------------------------------+
-| Grants for nanolims@localhost                                             |
-+---------------------------------------------------------------------------+
-| GRANT USAGE ON *.* TO 'nanolims'@'localhost'                              |
-| GRANT INSERT,SELECT,UPDATE ON `nanolims`.* TO 'nanolims'@'localhost'      |
-+---------------------------------------------------------------------------+
++---------------------------------------------------------------------------+  
+| Grants for nanolims@localhost                                             |  
++---------------------------------------------------------------------------+  
+| GRANT USAGE ON *.* TO 'nanolims'@'localhost'                              |  
+| GRANT INSERT,SELECT,UPDATE ON `nanolims`.* TO 'nanolims'@'localhost'      |  
++---------------------------------------------------------------------------+  
 
 Exit MySQL
 > exit
