@@ -178,7 +178,8 @@ Check grants were successful
 
 Should see: 
 
-[[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/admin/grant_nanolims_demo.PNG]]
+[[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/admin/grant_nanolims_demo.PNG]]  
+
 _*update: should now include GRANT for delete_
 
 Exit MySQL
