@@ -164,7 +164,9 @@ Grant permissions to user to the new database
 
 > GRANT SELECT ON nanolims_demo.* TO 'nanolims'@'localhost';   
 
-> GRANT UPDATE ON nanolims_demo.* TO 'nanolims'@'localhost';    
+> GRANT UPDATE ON nanolims_demo.* TO 'nanolims'@'localhost';
+
+> GRANT DELETE ON nanolims_demo.* TO 'nanolims'@'localhost';    
 
 _Do to differences in copy/paste functions to MYSQL, ensure ‘ are all apostrophe or all single quotes (and not backticks)_
 
@@ -177,6 +179,7 @@ Check grants were successful
 Should see: 
 
 [[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/admin/grant_nanolims_demo.PNG]]
+_*update: should now include GRANT for delete_
 
 Exit MySQL
 > exit
@@ -215,6 +218,8 @@ Grant permissions to user to the new database
 
 > GRANT UPDATE ON nanolims.* TO 'nanolims'@'localhost'; 
 
+> GRANT DELETE ON nanolims.* TO 'nanolims'@'localhost';
+
 _Do to differences in copy/paste functions to MYSQL, ensure ‘ are all apostrophe or all single quotes (and not backticks)_
 
 
@@ -226,7 +231,8 @@ Check grants were successful
 
 Should see: 
 
-[[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/admin/grant_nanolims.PNG]]
+[[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/admin/grant_nanolims.PNG]]  
+_*update: should now include GRANT for delete_
 
 Exit MySQL
 > exit
