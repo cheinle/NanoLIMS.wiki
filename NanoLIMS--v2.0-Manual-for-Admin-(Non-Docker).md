@@ -11,7 +11,7 @@
 * [Approve Project Names As Needed](#approve-project-names-as-needed)
 * [Add Dropdown Options](#add-dropdown-options)
 * [Update Dropdown Options](#update-dropdown-options)
-* [Change Visibility](#change-visibility)
+* [Delete Dropdown Options](#delete-dropdown-options)
 * [Create Custom Fields](#create-custom-fields)
 * [Disclaimer](#disclaimer)
 
