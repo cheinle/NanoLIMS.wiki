@@ -51,42 +51,37 @@ If you are using a hosted service, please check their documentation for which fo
 Use the put command to move the ‘NanoLIMS-master.zip’ file from your local computer  to the document root directory of your remote server
 >  put NanoLIMS-master.zip
 
-Unzip ‘NanoLIMS-master.zip’ and rename file to ‘nanolims’
-> unzip NanoLIMS-master.zip
-> mv NanoLIMS-master nanolims
+Unzip ‘NanoLIMS-master.zip’ and rename file to ‘NanoLIMS’
+> unzip NanoLIMS-master.zip    
+> mv NanoLIMS-master NanoLIMS
 
-### Set paths for NanoLIMS by telling it where you put your nanolims folder
+### Set paths for NanoLIMS by telling it where you put your nanolims folder (Optional)
 If stored in a subdirectory of document root directory, set path to these files at the top of the page in variable $path_to_webroot in login.php near ‘Set Variable For Document Root Path’ and variable $logout_path in path.php. This will be the path from your document root directory to any subdirectory within it
-
-[[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/admin/path_to_webroot.png]]
 
 > cd nanolims
 > vi login.php
 
 _If using vi editor, type 'i' to begin editing document. Change variable $path_in_webroot , save and exit using [esc] : wq [enter]_
 
-[[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/admin/path.PNG]]
+[[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/admin/path_to_webroot.png]]
 
 > vi path.php
 
-_If using vi editor, type 'i' to begin editing document. Change variable $logout_path, save and exit using [esc] : wq [enter]_
+_If using vi editor, type 'i' to begin editing document. Change variable $logout_path, save and exit using [esc] : wq [enter]_    
 
-Change $site_url in password_reset/forgot_passwordck.php to your domain name (www.example.com) or host ip address. This is used to create email to send to user for re-setting password.  
-Ex: $site_url = “[domain name of my website or host ip address]/password_reset/”;
-
-[[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/admin/site_url.png]]
-
->  vi password_reset/forgot_passwordck.php
-
-_If using vi editor, type 'i' to begin editing document. Change variable for $site_url save and exit using [esc] : wq [enter]_
-
+[[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/admin/path.PNG]]
 
 ### Separate ‘Important Accessories.zip’ from files and remove from webroot
 Open nanolims directory (if not already inside)
 
 Move ‘Important Accessories.zip’ out of webroot
 
-Zip file contains four files: database_schema.pdf, nanolims_empty.sql, nanolims_demo.sql, and example_connection.txt
+Zip file contains four files: 
+* database_schema.pdf
+* nanolims_empty.sql
+* nanolims_demo.sql
+* example_connection.txt
+
 > sudo mv Important Accessories.zip ../../     Or    Ex: > mv Important Accessories.zip /var/www/
 
 Unzip 
@@ -95,7 +90,7 @@ Unzip
 # Security - Where To Store Database Connection & Permissions \*
 ### Store connection to database in file above the document root folder so that it is not exposed to the web (Example of connection is in example_connection.txt)
 If you are in your document root folder, change directories to one directory level outside of the document root directory
-> cd ../
+> cd ../    
 Ex: cd /var/www/
 
 Then make a directory called nanolims_config
@@ -114,16 +109,16 @@ Ensure read permissions for ‘other’ user on connection.txt
 > sudo chmod o+r connection.txt
 
 Find the path to to connection.txt and note it
->pwd
-Ex: < /var/www/nanolims_config/
-So full path is /var/www/nanolims_config/connection.txt 
+>pwd    
+Ex: < /var/www/nanolims_config/    
+So full path is /var/www/nanolims_config/connection.txt     
 
 Change back to nanolims folder and edit ‘database_connection.php’
 
-Ex: > cd /var/www/html/nanolims/
+Ex: > cd /var/www/html/nanolims/    
 
-Replace ‘include('/my/connection/path/example_connection.txt');’ to the path where your new connection.txt is stored and save
-Ex: include('/var/www/nanolims_config/connection.txt');
+Replace ‘include('/my/connection/path/example_connection.txt');’ to the path where your new connection.txt is stored and save    
+Ex: include('/var/www/nanolims_config/connection.txt');    
 
 ### Ensure read and write access for the following files for user ‘other’:
 (Each command assumes you are in nanolims directory and that you have the correct system privileges to edit file permissions)
@@ -188,9 +183,9 @@ Update connection.txt previously mentioned in ‘Security - Where To Store Datab
 
 $dbc=@mysqli_connect('localhost','nanolims','[password]','nanolims_demo') or die ('Could not connect to the database because:'.mysqli_connect_error());
 
-Go to http://[myipaddress]/[path from document root to nanolims folder]/nanolims/login.php  
+Go to http://[myipaddress]/[path from document root to nanolims folder]/NanoLIMS/login.php  
 
-Ex: http://localhost/nanolims/login.php 
+Ex: http://localhost/NanoLIMS/login.php 
 
 Login page should now display
 
@@ -203,12 +198,12 @@ Sign into your sql database from your ‘Important Accessories’ directory usin
 Create a new database
 > CREATE DATABASE nanolims;
 
-Import sql file found in the ‘Important Accessories.zip’ file
+Import sql file found in the ‘Important Accessories.zip’ file    
 > USE nanolims;  
 
 > source nanolims_empty.sql;
 
-Create a new user just for NanoLIMS  to use (only if not created for Demo) 
+Create a new user just for NanoLIMS  to use (only if not created for Demo)     
 > CREATE USER 'nanolims'@'localhost' IDENTIFIED BY '[password]'  
 
 Grant permissions to user to the new database  
@@ -226,7 +221,7 @@ _Do to differences in copy/paste functions to MYSQL, ensure ‘ are all apostrop
 Reload all privileges
 >FLUSH PRIVILEGES;
 
-Check grants were successful 
+Check grants were successful    
 > SHOW GRANTS FOR 'nanolims'@'localhost';  
 
 Should see: 
@@ -234,24 +229,32 @@ Should see:
 [[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/admin/grant_nanolims.PNG]]  
 _*update: should now include GRANT for delete_
 
-Exit MySQL
+Exit MySQL    
 > exit
 
 Update connection.txt previously mentioned in ‘Security - Where To Store Database Connection & Permissions’ portion of the manual with your newly created user, password, and database name
 
 $dbc=@mysqli_connect('localhost','nanolims','[password]','nanolims') or die ('Could not connect to the database because:'.mysqli_connect_error());
 
-Go to http://[myipaddress]/[path from document root to nanolims folder]/nanolims/login.php  
+Go to http://[myipaddress]/[path from document root to nanolims folder]/NanoLIMS/login.php  
 
-Ex: http://localhost/nanolims/login.php 
+Ex: http://localhost/NanoLIMS/login.php 
 
 Login page should now display
 
 Continue onto Create Admin User portion of manual to login and view pre populated projects and samples 
 
 # Creating Admin User	
-In your web browser go to http://[myipaddress]/[path from document root to nanolims folder]/nanolims/login.php 
-Ex: http://localhost/nanolims/login.php 
+In your web browser go to http://[myipaddress]/[path from document root to nanolims folder]/NanoLIMS/login.php 
+Ex: http://localhost/NanoLIMS/login.php    
+
+1. Create New User
+2. Login With Default NanoLIMS Admin User
+3. Activate New Admin User
+4. Deactivate Default NanoLIMS Admin User
+
+
+1. Create New User    
 
 Select ‘Create an account’ 
 
@@ -261,25 +264,30 @@ Enter account details and check the checkbox ‘Sign-Up As System Admin’
 
 [[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/admin/signup.png]]
 
+2. Login With Default NanoLIMS Admin User
 
-If you are the first user in the database you are now the system admin and also the only user. All other new users,including any new alternative system admin, will follow the same steps but an email approval will be sent to you to activate their accounts. 
+NanoLIMS comes with an admin user pre-loaded.
 
-Please check junk mail and spam filters for registration emails sent by server. For first user, email will not be sent. Please proceed to sign in. 
+Username: admin@nanolims.com
+Password: admin    
 
-Alternatively, admins can create new users in the webUI using the ‘Add Users’ feature under ‘Admin Tools’
+3. Activate New Admin User    
+Change Login Allow (Y/N) to 'Yes' for new user   
 
-## Activating User Accounts:
-Once you receive an email notification for adding a new user, login with your username and password and select ‘Admin Tools’ from the toolbar and then select ‘Change Visibility’  from the dropdown 
+4. Deactivate Default NanoLIMS Admin User    
+Go to 'Admin Tools'    
+Select 'User Info'    
+Select 'Update User Login'    
 
-[[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/admin/activate_user.png]]
-
-
-Use ‘Option2: Make Visible’, to  activate your user. Select Table Name ‘user’ and then select the user’s email address from ‘Field Value Name’ dropdown. Select Yes or No if the user should be added as an admin in dropdown ‘Admin?’, granting them access to the Admin Tools. Manually send an email to user letting them know their account has been activated
-
-[[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/admin/activate_user2.png]]
+Change Login Allow (Y/N) to 'No' for admin@nanolims.com      
 
 # Creating More Users
-Admins can create new users in the webUI using the ‘Add Users’ feature under ‘Admin Tools’
+Admins can create new users in the webUI:    
+Go to 'Admin Tools'    
+Select 'User Info'    
+Select 'Add Users'     
+  
+Alternatively, users can register using 'Create an account' feature on login page. An email will be sent to admin to activate their account
 
 # How To Customize Colors and Homepage Picture
 Colors can be edited in config/css.php
@@ -296,6 +304,7 @@ Login page background can be changed in aquired/assets/img/bg. Login rotates thr
 
 # Set-up Freezer Storage
 Select ‘Admin Tools’ from main toolbar
+Select ‘Add Manipulate Dropdown Options’ from dropdown
 Select ‘Add Freezer/Drawer’ from dropdown
 
 [[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/admin/freezer.png]]
@@ -349,7 +358,9 @@ Blank-Sterilization sample types are currently are set to have no sampling durat
 # Approve Project Names As Needed
 Once a user has requested a project name to be added to the database, the admin will be sent an email with this information
 
-Login and select ‘Admin Tools’ and then select ‘Add Project Name’
+Login and select ‘Admin Tools’  
+Select ‘Add Manipulate Dropdown Options’ from dropdown    
+Select ‘Add Project Name’    
 
 Fill out information using the information in the email sent to you. Email user separately, before entering any information, if there are any questions. An email will automatically be generated to notify the user that their project name has been approved and entered, once you submit the form
 
@@ -358,7 +369,9 @@ Fill out information using the information in the email sent to you. Email user 
 # Add Dropdown Options
 Admins can quickly add options to any dropdown option used for sample entry
 
-Select ‘Admin Tools’ and then select ‘Add Dropdown Options’ from the dropdown
+Select ‘Admin Tools’    
+Select ‘Add Manipulate Dropdown Options’ from dropdown     
+Select ‘Add Dropdown Options’ from the dropdown   
 
 Choose desired table to add to from the Table Name dropdown (ex: Media Type)
 
@@ -373,7 +386,9 @@ _Note : Users can also add a to limited amount of fields on their own under ‘U
 # Update Dropdown Options
 Admins can update options to any dropdown option used for sample entry. This option would most likely be used to correct typing errors. Updates will update all old entries in the database automatically 
 
-Select ‘Admin Tools’ and then select ‘Add Dropdown Options’ from the dropdown
+Select ‘Admin Tools’  
+Select ‘Add Manipulate Dropdown Options’ from dropdown      
+Select ‘Add Dropdown Options’ from the dropdown
 
 Choose desired table to update from the Table Name dropdown (ex: Media Type)
 
@@ -385,11 +400,13 @@ Press the Update button
 
 [[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/admin/update_dropdown.png]]
 
-# Change Visibility
+# Delete Dropdown Options
 Admins can delete options to any dropdown option used for sample entry by changing their visibility in the database. This option may be used if an option is no longer being used and should not be chosen. Updates to visibility will remove the option from being chosen but does not change any sample entries which have been entered with the option that is being removed. 
 _Note: Any option that is ‘deleted’ can be made visible again if needed by selecting ‘Option 2: Make Visible’_
 
-Select ‘Admin Tools’ and then select ‘Change Visibility’’ from the dropdown  
+Select ‘Admin Tools’    
+Select ‘Add Manipulate Dropdown Options’ from dropdown    
+Select ‘Delete Dropdown Options’ from the dropdown  
 
 Choose desired table to update from the Table Name dropdown (ex: Media Type)  
 
@@ -402,7 +419,7 @@ Press the Delete button
 # Create Custom Fields 
 Admins can add custom fields to record custom information about their samples
 
-NanoLIMS currently allows admins to add up to 10 custom numeric entries and 10 custom text entries (free text or dropdown). All numeric entries are of the form 999.99 and are checked for this format
+NanoLIMS currently allows admins to add custom numeric and text entries (free text or dropdown). 
 
 To create a custom field:    
 
@@ -414,7 +431,7 @@ If Text Dropdown, enter dropdown options seperated by semi-colon in ‘Enter Dro
 
 Select if the new field is to be required input for each sample. 
 
-_**Created Fields can be edited and visibility changed using the ‘Update Dropdown Options’ and ‘Change Visibility’ functions as noted above_
+_**Created Fields can be edited and visibility changed (non-permanent delete) using the ‘Update Dropdown Options’ and ‘Change Visibility’ functions as noted above_
 
 [[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/admin/add_custom.png]]
 
