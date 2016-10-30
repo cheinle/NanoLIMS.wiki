@@ -302,9 +302,11 @@ Background color can be edited in body{} block of Home Page section
 
 Navigation bar colors can be edited in Navigation Bar section
 
+[[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/admin/css.png]]    
+
 Login page background can be changed in aquired/assets/img/bg. Login rotates through 4 images. Upload image and rename to 1.jpg-4.jpg
 
-[[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/admin/css.png]]
+
 
 # Set-up Freezer Storage
 Select ‘Admin Tools’ from main toolbar
