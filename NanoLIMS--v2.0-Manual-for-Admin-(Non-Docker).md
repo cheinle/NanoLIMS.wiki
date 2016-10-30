@@ -345,8 +345,10 @@ Click Submit button. Repeat as needed
 
 [[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/admin/freezer_drawer.png]]
 
-# Set-up Sample Types
-Select ‘Add Sample Type’ from ‘Admin Tools’ on the main toolbar
+# Set-up Sample Types    
+Select ‘Admin Tools’ on the main toolbar    
+Select 'Manipulate Dropdown Options'   
+Select ‘Add Sample Type’   
 
 Fill in form. Note that Sample Type ID will be used to build the unique sample names ([YYYY/MM/DD][Project Name][Sample Type][3-digit sample number]). This allows the user to quickly identify which sample type it is.  
 
