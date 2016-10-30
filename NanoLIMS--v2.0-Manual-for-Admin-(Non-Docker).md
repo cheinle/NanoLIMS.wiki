@@ -268,10 +268,14 @@ Enter account details and check the checkbox ‘Sign-Up As System Admin’
 
 NanoLIMS comes with an admin user pre-loaded.
 
-Username: admin@nanolims.com
+Username: admin@nanolims.com    
 Password: admin    
 
-###Activate New Admin User    
+###Activate New Admin User  
+Go to 'Admin Tools'    
+Select 'User Info'    
+Select 'Update User Login'  
+  
 Change Login Allow (Y/N) to 'Yes' for new user   
 
 ###Deactivate Default NanoLIMS Admin User    
