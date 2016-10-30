@@ -248,13 +248,13 @@ Continue onto Create Admin User portion of manual to login and view pre populate
 In your web browser go to http://[myipaddress]/[path from document root to nanolims folder]/NanoLIMS/login.php 
 Ex: http://localhost/NanoLIMS/login.php    
 
-1. Create New User
-2. Login With Default NanoLIMS Admin User
-3. Activate New Admin User
-4. Deactivate Default NanoLIMS Admin User
+1. [Create New User](#create-new-user) 
+2. [Login With Default NanoLIMS Admin User](#login-with-default-nanoLIMS-admin-user)
+3. [Activate New Admin User](#activate-new-admin-user)
+4. [Deactivate NanoLIMS Default Admin User](#deactivate-NanoLIMS-default-admin-user)
 
 
-1. Create New User    
+###Create New User    
 
 Select ‘Create an account’ 
 
@@ -264,17 +264,17 @@ Enter account details and check the checkbox ‘Sign-Up As System Admin’
 
 [[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/admin/signup.png]]
 
-2. Login With Default NanoLIMS Admin User
+###Login With Default NanoLIMS Admin User
 
 NanoLIMS comes with an admin user pre-loaded.
 
 Username: admin@nanolims.com
 Password: admin    
 
-3. Activate New Admin User    
+###Activate New Admin User    
 Change Login Allow (Y/N) to 'Yes' for new user   
 
-4. Deactivate Default NanoLIMS Admin User    
+###Deactivate Default NanoLIMS Admin User    
 Go to 'Admin Tools'    
 Select 'User Info'    
 Select 'Update User Login'    
