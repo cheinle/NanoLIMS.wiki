@@ -277,6 +277,7 @@ Select 'User Info'
 Select 'Update User Login'  
   
 Change Login Allow (Y/N) to 'Yes' for new user   
+If User role is not set to 'Admin', switch at this time to make yourself an Admin    
 
 ###Deactivate Default NanoLIMS Admin User    
 Go to 'Admin Tools'    
