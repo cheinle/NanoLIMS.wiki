@@ -275,16 +275,24 @@ Password: admin
 Go to 'Admin Tools'    
 Select 'User Info'    
 Select 'Update User Login'  
+
+[[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/admin/admin_dropdown_options.png]] 
   
 Change Login Allow (Y/N) to 'Yes' for new user   
-If User role is not set to 'Admin', switch at this time to make yourself an Admin    
+If User role is not set to 'Admin', switch at this time to make yourself an Admin  
+
+[[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/admin/update_login_info_user.png]]  
 
 ###Deactivate Default NanoLIMS Admin User    
 Go to 'Admin Tools'    
 Select 'User Info'    
 Select 'Update User Login'    
 
-Change Login Allow (Y/N) to 'No' for admin@nanolims.com      
+[[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/admin/admin_dropdown_options.png]] 
+
+Change Login Allow (Y/N) to 'No' for admin@nanolims.com     
+
+[[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/admin/update_login_info_admin.png]]   
 
 # Creating More Users
 Admins can create new users in the webUI:    
@@ -292,7 +300,11 @@ Go to 'Admin Tools'
 Select 'User Info'    
 Select 'Add Users'     
   
+[[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/admin/admin_dropdown_options.png]]   
+
 Alternatively, users can register using 'Create an account' feature on login page. An email will be sent to admin to activate their account
+
+[[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/admin/add_user.png]]  
 
 # How To Customize Colors and Homepage Picture
 Colors can be edited in config/css.php
@@ -314,7 +326,7 @@ Select ‘Admin Tools’ from main toolbar
 Select ‘Add Manipulate Dropdown Options’ from dropdown
 Select ‘Add Freezer/Drawer’ from dropdown
 
-[[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/admin/freezer.png]]
+
 
 ### To add Freezer Names  
 Select ‘Add Freezers’ from dropdown  
@@ -323,7 +335,7 @@ Enter Freezer name in ‘New Freezer Name’ input
 
 Click ‘Submit Button
 
-[[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/admin/freezer2.png]]
+[[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/admin/add_freezer.png]]
 
 
 ### To add Drawer Names
@@ -333,7 +345,7 @@ Enter Drawer name in ‘New Drawer Name’ input
 
 Click ‘Submit Button
 
-[[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/admin/drawer.png]]
+[[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/admin/add_drawers.png]]
 
 ### To link Drawers to Freezers
 Select ‘Connect Drawers To Freezers’ from dropdown  
@@ -344,7 +356,7 @@ Select a Drawer Name from ‘Pick A Freezer’ dropdown for which you would like
 
 Click Submit button. Repeat as needed
 
-[[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/admin/freezer_drawer.png]]
+[[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/admin/connect_freezer_drawers.png]]
 
 # Set-up Sample Types    
 Select ‘Admin Tools’ on the main toolbar    
@@ -362,7 +374,7 @@ Sample Name: 2015/10/21MyFirstProjectF001
 _Note: Sample types P (pooling) and B (sterilization blank) come already populated. 
 Blank-Sterilization sample types are currently are set to have no sampling duration regardless of what is input_
 
-[[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/admin/sample_type.png]]
+[[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/admin/add_sample_type.png]]
 
 # Approve Project Names As Needed
 Once a user has requested a project name to be added to the database, the admin will be sent an email with this information
@@ -373,7 +385,7 @@ Select ‘Add Project Name’
 
 Fill out information using the information in the email sent to you. Email user separately, before entering any information, if there are any questions. An email will automatically be generated to notify the user that their project name has been approved and entered, once you submit the form
 
-[[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/admin/add_project_admin.png]]
+[[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/admin/admin_add_project.png]]
 
 # Add Dropdown Options
 Admins can quickly add options to any dropdown option used for sample entry
@@ -390,7 +402,7 @@ Press the Add button
 
 _Note : Users can also add a to limited amount of fields on their own under ‘Update Sample Fields’_
 
-[[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/admin/add_dropdown.png]]
+[[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/admin/add_dropdown_options.png]]
 
 # Update Dropdown Options
 Admins can update options to any dropdown option used for sample entry. This option would most likely be used to correct typing errors. Updates will update all old entries in the database automatically 
@@ -407,7 +419,7 @@ Correct the entry in the ‘Edit Entry Here’ Box
 
 Press the Update button
 
-[[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/admin/update_dropdown.png]]
+[[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/admin/update_dropdown_options.png]]
 
 # Delete Dropdown Options
 Admins can delete options to any dropdown option used for sample entry by changing their visibility in the database. This option may be used if an option is no longer being used and should not be chosen. Updates to visibility will remove the option from being chosen but does not change any sample entries which have been entered with the option that is being removed. 
@@ -423,7 +435,7 @@ Select the entry that you would like to delete
 
 Press the Delete button  
 
-[[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/admin/change_visibility.png]]
+[[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/admin/delete_dropdown_options.png]]
 
 # Create Custom Fields 
 Admins can add custom fields to record custom information about their samples
@@ -442,7 +454,7 @@ Select if the new field is to be required input for each sample.
 
 _**Created Fields can be edited and visibility changed (non-permanent delete) using the ‘Update Dropdown Options’ and ‘Change Visibility’ functions as noted above_
 
-[[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/admin/add_custom.png]]
+[[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/admin/create_sample_fields.png]]
 
 # Disclaimer
 All NanoLIMS users are responsible for their own data security. Please take any necessary extra precautions to reduce the inherent risk involved with database exposure to the internet such as SQLi and xxs attacks. NanoLIMS utilizes prepared statements and htmlspecialchars to help protect against these attacks. However, NanoLIMS has been created for a closed internet connection and has not been rigorously tested against these types of attacks Please backup all database information as needed
