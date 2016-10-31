@@ -27,15 +27,15 @@ An email will be sent to admin notifying them of your request. Admin will activa
 #Request Project Name
 Select ‘Add a New Project’ under the ‘Setting Up a New Project?’ button on the home screen. Alternatively, select ‘Add   Project Name For Approval’ under the ‘Update Sample Fields’ in the main toolbar
 
-[[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/user/project.png]]
+[[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/user/project_main_page_v2.PNG]]
 
 or 
 
-[[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/user/project2.png]]
+[[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/user/project_tool_bar_v2.PNG]]
 
 Fill in information about project. Currently the ‘Project Abbreviated Name’ is used along with the 3-digit sample numbers in the project to build a unique name for each of our samples for use when submitting samples to our sequencing facility to our sequencing facility ( see ‘Sequencing Submission Info’ for more information)
 
-[[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/user/project3.png]]
+[[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/user/project_request_v2.PNG]]
 
 An email will be sent to the admin notifying them of your request. The admin will enter the project name information and an email will be sent to you once they have entered your new project information
 
@@ -48,7 +48,7 @@ Add Samplers/ Add Analysis/ Add DNA Extraction Kit/  Add Media Typ  /Add Samplin
 
 Select the dropdown you would like to add to or populate
 
-[[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/user/dropdowns.png]]
+[[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/user/populate_dropdowns_v2.PNG]]
 
 Fill in form and Submit
 
@@ -58,14 +58,14 @@ Select ‘Sample Management’ from toolbar. Select ‘Insert Sample’ from dro
 Alternatively, select ‘Adding Samples to Existing Project?’ button on home screen and select ‘Insert Sample(s)’ Below are  i) first option  ii) alternative option
 
 i) 
-[[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/user/insert_samples.png]]
+[[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/user/add_samples_toolbar_v2.PNG]]
 
 ii)
-[[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/user/insert_samples2.png]]
+[[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/user/add_samples_main_page_v2.PNG]]
 
 Click on alternate tabs to fill in remaining info for sample. Please note that some User Created Fields will be required
 
-[[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/user/insert_samples3.png]]
+[[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/user/form_insert_v2.PNG]]
 
 # Updating Samples
 Select ‘Sample Management’ from toolbar. Select ‘Update Sample’ from dropdown menu 
@@ -74,40 +74,34 @@ Populate field with sample name and click ‘Lookup’
 
 Edit desired fields and click ‘Update’ button
 
-[[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/user/update_samples.png]]
-
-[[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/user/update_samples2.png]]
+[[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/user/update_samples_v2.PNG]]
 
 # Query Info
-Select ‘Query Info’ from toolbar  
+* Select ‘Query Info’ from toolbar  
+* Select ‘Query Sample Info’ from dropdown menu
+* Choose if you want to search samples by Date And/Or Specific field
+* Choose if you would like to display the results to the screen or if you would like to download an tab-delimited text file  
 
-Select ‘Query Sample Info’ from dropdown menu
-
-[[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/user/query_samples.png]]
-
-Choose if you want to search samples by Date And/Or Specific field
-
-[[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/user/query_samples2.png]]
-
-Choose which columns you would like to display (default ‘All’)
-
-[[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/user/query_samples3.png]]
+[[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/user/query_samples_v2.PNG]]
 
 
-Choose if you would like to display the results to the screen or if you would like to download an MS Excel Worksheet  
-Optional: Choose to include read submission IDs or User Created Fields
+### Sorting Samples     
+If you choose to Display to Screen, click on headers to sort your samples by that column. Use 'Sample Sort' Column to correctly sort your samples by number
 
-[[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/user/query_samples4.png]]
+<image>
 
-If you choose to Display to Screen, click on headers to sort your samples by that column. Use Sample Sort Column to correctly sort your samples by number
-
+### Narrowing Search Results
 Use Search bar to search samples by information. If you are searching for a word that contains spaces or is part of another word, try putting double quotes around the word you are searching for. Ex: “Sam” would find the word “Sam” but Sam without the double quotes would also find ‘Sample’ 
 
-[[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/user/sample_display.png]]
+Search boxes in footers of each column will enable user to narrow down search results by multiple fields
+Ex: Search column media type 'TSA' and then by collector 'Dan'
 
-Data-Dump - If you want to quickly know information about all of the projects,locations, samplers, or sensors, select the option in ‘‘Data Dump’ at the bottom of the ‘Query Info’ page and select submit
+<image>
 
-[[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/user/data_dump.png]]
+### Data Dumps
+Data-Dump - If you want to quickly know information about all of the projects,locations, samplers, media types, or sensors, select the tab ‘Data Dump’ and select submit
+
+[[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/user/data_dump_v2.PNG]]
 
 # Bulk Update Samples
 Option available to bulk update samples:
@@ -121,9 +115,11 @@ Select ‘Query  Info’ from main toolbar
  
 Select ‘Query Sample Info’ from dropdown  
 
-Select batch of samples to update by using Select Dates or Select Field to Query Samples
+Select ‘Bulk Update’ tab  
 
-[[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/user/bulk_update.png]]
+Look-up samples to update by using Select Dates or Select Field to Query Samples
+
+[[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/user/bulk_update_v2.PNG]]
 
 _Note: This will narrow down the numbers of samples to select from to update. Only samples which have a check are updated_
 
@@ -131,7 +127,7 @@ Select Bulk Action
 
 Click Submit
 
-[[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/user/storage_bulk_update.png]]
+[[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/user/bulk_update_storage_v2.PNG]]
 
 Fill out information and click button to update  
 
@@ -172,7 +168,7 @@ If you are pooling raw samples for processing, do this by adding multiple sample
 ### Pooling DNA extractions
 If you are pooling samples that are already entered into the database for DNA extraction, these samples will need be assigned new sample number 
 
-[[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/user/dna_pooling.png]]
+[[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/user/pooling_extract_dna_v2.PNG]]
 
 Select ‘Sample Management’ from main toolbar
 
@@ -205,7 +201,7 @@ Select Date and/or sample name or display all
 
 Click Submit
 
-[[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/user/query_pooling.png]]
+[[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/user/query_extract_pooling_v2.PNG]]
 
 Click on sample name you wish to view to expand pooling information
 
@@ -270,7 +266,7 @@ Select ‘View Past Submission’ from dropdown
 
 Make Selection by Date and/or Project Name or Display All
 
-[[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/user/query_seq_sub.png]]
+[[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/user/seq_query_v2.PNG]]
 
 Click on button to expand sequencing information
 
@@ -287,7 +283,21 @@ Select ‘Download to MS Excel worksheet’
 
 Click Submit  
 
-Click on ‘Click To Download’ link
+Use search function to look-up samples you would like to print labels for    
+
+Select to generate QR codes by sample name or by barcode field (user populated) 
+
+[[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/user/label_prep_query_v2.PNG]]
+
+Option 1:    
+Right click on browser window to print QR codes  
+
+[[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/user/label_prep_output_v2.PNG]]  
+
+Option 2:   
+Click on 'download alternative file' to download a tab-delimited .txt file to use in an external label printing software such as Brady LabelMark or Zebra
+
+[[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/user/label_prep_alt_output_v2.PNG]]  
 
 # FAQ
 FAQ can be found on the main toolbar as ‘FAQ’  
