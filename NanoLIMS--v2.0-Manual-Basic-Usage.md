@@ -201,7 +201,7 @@ Select Date and/or sample name or display all
 
 Click Submit
 
-[[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/user/query_extract_pooling_v2.PNG]]
+[[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/user/pooling_extract_query_v2.PNG]]
 
 Click on sample name you wish to view to expand pooling information
 
