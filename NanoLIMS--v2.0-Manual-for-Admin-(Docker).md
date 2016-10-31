@@ -199,7 +199,7 @@ Press the Delete button
 # Create Custom Fields 
 Admins can add custom fields to record custom information about their samples on a per sample basis. These custom fields will appear in the 'User Created Fields' in both Insert Sample and Update Sample.
 
-[[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/admin/form_insert_user_created_field.PNG]]
+[[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/admin/form_insert_user_created_field_tab.PNG]]
 
 NanoLIMS currently allows admins to add custom numeric and text entries (free text or dropdown). 
 
