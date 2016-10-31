@@ -77,10 +77,13 @@ Edit desired fields and click ‘Update’ button
 [[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/user/update_samples_v2.PNG]]
 
 # Query Info
-* Select ‘Query Info’ from toolbar  
-* Select ‘Query Sample Info’ from dropdown menu
-* Choose if you want to search samples by Date And/Or Specific field
-* Choose if you would like to display the results to the screen or if you would like to download an tab-delimited text file  
+Select ‘Query Info’ from toolbar  
+
+Select ‘Query Sample Info’ from dropdown menu  
+
+Choose if you want to search samples by Date And/Or Specific field   
+
+Choose if you would like to display the results to the screen or if you would like to download an tab-delimited text file  
 
 [[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/user/query_samples_v2.PNG]]
 
