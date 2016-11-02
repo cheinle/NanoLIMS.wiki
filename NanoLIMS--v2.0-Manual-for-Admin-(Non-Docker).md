@@ -123,20 +123,20 @@ Ex: include('/var/www/nanolims_config/connection.txt');
 ### Ensure read and write access for the following files for user ‘other’:
 (Each command assumes you are in nanolims directory and that you have the correct system privileges to edit file permissions)
 
-* /sequencing/sequencing_sample_submission_forms/ , sequencing_form.xlsx, and document_name.xls
+* /sequencing/sequencing_sample_submission_forms/ , sequencing_form.xlsx, nanolims_labels.txt, nanolims_export.txt
 
 > cd sequencing/
 > chmod o+rw sequencing_form.xlsx
 
-* /query_samples/document_name.xls
+* /query_samples/nanolims_export.txt
 
 > cd query_samples/
-> chmod o+rw document_name.xls
+> chmod o+rw nanolims_export.txt
 
-* /labels/document_name.xls
+* /labels/nanolims_labels.txt
 
 > cd labels/
-> chmod o+rw document_name.xls
+> chmod o+rw nanolims_labels.txt
 
 # Upload Database Structure
 ## DEMO:Import nanolims_demo.sql to MYSQL
