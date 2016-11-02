@@ -282,10 +282,6 @@ Currently users are able to export xls sheet for use by any label making softwar
 
 Select ‘Label Prep’ from main toolbar  
 
-Select ‘Download to MS Excel worksheet’  
-
-Click Submit  
-
 Use search function to look-up samples you would like to print labels for    
 
 Select to generate QR codes by sample name or by barcode field (user populated) 
