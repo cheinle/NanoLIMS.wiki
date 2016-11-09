@@ -80,7 +80,7 @@ Zip file contains four files:
 * database_schema.pdf
 * nanolims_empty.sql
 * nanolims_demo.sql
-* example_connection.txt
+* example_connection.php
 
 > sudo mv Important Accessories.zip ../../     Or    Ex: > mv Important Accessories.zip /var/www/
 
@@ -88,7 +88,7 @@ Unzip
 > sudo unzip ../../Important Accessories.zip
 
 # Security - Where To Store Database Connection & Permissions \*
-### Store connection to database in file above the document root folder so that it is not exposed to the web (Example of connection is in example_connection.txt)
+### Store connection to database in file above the document root folder so that it is not exposed to the web (Example of connection is in example_connection.php)
 If you are in your document root folder, change directories to one directory level outside of the document root directory
 > cd ../    
 Ex: cd /var/www/
@@ -96,29 +96,29 @@ Ex: cd /var/www/
 Then make a directory called nanolims_config
 > sudo mkdir nanolims_config 
 
-Make a file called connection.txt and copy the contents of ‘example_connection.txt’ (stored in the Important Accessories.zip file just unzipped) to it (we will edit this later). Do this by copying the 'example_connection.txt' file from the Important Accessories directory into your nanolims_config folder
+Make a file called connection.txt and copy the contents of ‘example_connection.php’ (stored in the Important Accessories.zip file just unzipped) to it (we will edit this later). Do this by copying the 'example_connection.php' file from the Important Accessories directory into your nanolims_config folder
 
 > cd /var/www/Important Accessories/
-> sudo cp example_connection.txt /var/www/nanolims_config/connection.txt
+> sudo cp example_connection.php /var/www/nanolims_config/connection.php
 
 Change back to nanolims_config folder
 
 > cd /var/www/nanolims_config/
 
-Ensure read permissions for ‘other’ user on connection.txt
-> sudo chmod o+r connection.txt
+Ensure read permissions for ‘other’ user on connection.php
+> sudo chmod o+r connection.php
 
-Find the path to to connection.txt and note it
+Find the path to to connection.php and note it
 >pwd    
 Ex: < /var/www/nanolims_config/    
-So full path is /var/www/nanolims_config/connection.txt     
+So full path is /var/www/nanolims_config/connection.php     
 
 Change back to nanolims folder and edit ‘database_connection.php’
 
 Ex: > cd /var/www/html/nanolims/    
 
-Replace ‘include('/my/connection/path/example_connection.txt');’ to the path where your new connection.txt is stored and save    
-Ex: include('/var/www/nanolims_config/connection.txt');    
+Replace ‘include('/my/connection/path/example_connection.php');’ to the path where your new connection.php is stored and save    
+Ex: include('/var/www/nanolims_config/connection.php');    
 
 ### Ensure read and write access for the following files for user ‘other’:
 (Each command assumes you are in nanolims directory and that you have the correct system privileges to edit file permissions)
