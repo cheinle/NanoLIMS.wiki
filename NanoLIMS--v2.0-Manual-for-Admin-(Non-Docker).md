@@ -143,7 +143,9 @@ Ex: include('/var/www/nanolims_config/connection.php');
 Sign into your sql database from your ‘Important Accessories’ directory using either your mysql root user or an admin user with full privileges (now located one directory outside of document root Ex: /var/www/Important Accessories)    
 > mysql -u [username] -p    
 
-Import nanolims_demo.sql file found in the ‘Important Accessories.zip’ file. A database named 'nanolims_demo'and a user named 'nanolims_test' (with SELECT, INSERT, UPDATE and DELETE privileges) will be created. Password for 'nanolims_test' user is set to 'nanolims_password123'. Please open nanolims_demo.sql and change password before importing (shown below). Note this password and username is what will be stored in the connection.php file
+Import nanolims_demo.sql file found in the ‘Important Accessories.zip’ file. A database named 'nanolims_demo'and a user named 'nanolims_test' (with SELECT, INSERT, UPDATE and DELETE privileges) will be created. Password for 'nanolims_test' user is set to 'nanolims_password123'. Please open nanolims_demo.sql and change password before importing (shown below). Note this password and username is what will be stored in the connection.php file    
+
+Change password    
 
 [[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/admin/nanolims_demo.PNG]] 
 
@@ -169,7 +171,9 @@ Continue onto Create Admin User portion of manual to login and view pre populate
 Sign into your sql database from your ‘Important Accessories’ directory using either your mysql root user or an admin user with full privileges (now located one directory outside of document root Ex: /var/www/Important Accessories)
 > mysql -u [username] -p
 
-Import nanolims_empty.sql file found in the ‘Important Accessories.zip’ file. A database named 'nanolims_empty'and a user named 'nanolims' (with SELECT, INSERT, UPDATE and DELETE privileges) will be created. Password for 'nanolims' user is set to 'nanolims_password123'. Please open nanolims_empty.sql and change password before importing (shown below). Note this password and username is what will be stored in the connection.php file
+Import nanolims_empty.sql file found in the ‘Important Accessories.zip’ file. A database named 'nanolims_empty'and a user named 'nanolims' (with SELECT, INSERT, UPDATE and DELETE privileges) will be created. Password for 'nanolims' user is set to 'nanolims_password123'. Please open nanolims_empty.sql and change password before importing (shown below). Note this password and username is what will be stored in the connection.php file    
+
+Change password    
 
 [[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/admin/nanolims_empty.PNG]]
     
@@ -181,7 +185,7 @@ Exit MySQL
 
 Update connection.php previously mentioned in ‘Security - Where To Store Database Connection & Permissions’ portion of the manual with your newly created user, password, and database name
 
-$dbc=@mysqli_connect('localhost','nanolims','[password]','nanolims') or die ('Could not connect to the database because:'.mysqli_connect_error());
+$dbc=@mysqli_connect('localhost','nanolims','[password]','nanolims_empty') or die ('Could not connect to the database because:'.mysqli_connect_error());
 
 Go to http://[myipaddress]/[path from document root to nanolims folder]/NanoLIMS/login.php  
 
