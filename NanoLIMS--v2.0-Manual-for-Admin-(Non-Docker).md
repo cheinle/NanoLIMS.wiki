@@ -147,6 +147,7 @@ Import nanolims_demo.sql file found in the ‘Important Accessories.zip’ file.
 
 [[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/admin/nanolims_demo.PNG]] 
 
+Run source command to import NanoLIMS    
 > source nanolims_demo.sql;    
 
 Exit MySQL
@@ -172,6 +173,7 @@ Import nanolims_empty.sql file found in the ‘Important Accessories.zip’ file
 
 [[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/admin/nanolims_empty.PNG]]
     
+Run source command to import NanoLIMS    
 > source nanolims_empty.sql;    
 
 Exit MySQL    
