@@ -96,7 +96,7 @@ Ex: cd /var/www/
 Then make a directory called nanolims_config
 > sudo mkdir nanolims_config 
 
-Make a file called connection.txt and copy the contents of ‘example_connection.php’ (stored in the Important Accessories.zip file just unzipped) to it (we will edit this later). Do this by copying the 'example_connection.php' file from the Important Accessories directory into your nanolims_config folder
+Make a file called connection.php and copy the contents of ‘example_connection.php’ (stored in the Important Accessories.zip file just unzipped) to it (we will edit this later). Do this by copying the 'example_connection.php' file from the Important Accessories directory into your nanolims_config folder
 
 > cd /var/www/Important Accessories/
 > sudo cp example_connection.php /var/www/nanolims_config/connection.php
@@ -140,48 +140,21 @@ Ex: include('/var/www/nanolims_config/connection.php');
 
 # Upload Database Structure
 ## DEMO:Import nanolims_demo.sql to MYSQL
-Sign into your sql database from your ‘Important Accessories’ directory using either your mysql root user or an admin user with full privileges (now located one directory outside of document root Ex: /var/www/Important Accessories)
-> mysql -u [username] -p
+Sign into your sql database from your ‘Important Accessories’ directory using either your mysql root user or an admin user with full privileges (now located one directory outside of document root Ex: /var/www/Important Accessories)    
+> mysql -u [username] -p    
 
-Create a new database
-> CREATE DATABASE nanolims_demo;
+Import sql file found in the ‘Important Accessories.zip’ file. A database named 'nanolims_demo'and a user named 'nanolims_test' (with SELECT, INSERT, UPDATE and DELETE privileges) will be created. Password for 'nanolims_test' user is set to 'nanolims_password123'. Please open nanolims_demo.sql and change password before importing (shown below). Note this password and username is what will be stored in the connection.php file
 
-Import sql file found in the ‘Important Accessories.zip’ file
-> USE nanolims_demo;  
+[[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/admin/nanolims_demo.png]] 
 
-> source nanolims_demo.sql;
-
-Create a new user just for NanoLIMS  to use 
-> CREATE USER 'nanolims'@'localhost' IDENTIFIED BY '[password]';
-
-Grant permissions to user to the new database  
-> GRANT INSERT ON nanolims_demo.* TO 'nanolims'@'localhost';  
-
-> GRANT SELECT ON nanolims_demo.* TO 'nanolims'@'localhost';   
-
-> GRANT UPDATE ON nanolims_demo.* TO 'nanolims'@'localhost';
-
-> GRANT DELETE ON nanolims_demo.* TO 'nanolims'@'localhost';    
-
-_Do to differences in copy/paste functions to MYSQL, ensure ‘ are all apostrophe or all single quotes (and not backticks)_
-
-Reload all privileges
-> FLUSH PRIVILEGES;  
-
-Check grants were successful 
-> SHOW GRANTS FOR 'nanolims'@'localhost';  
-
-Should see: 
-
-[[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/admin/grant_nanolims_demo.PNG]]  
-_*update: should now include GRANT for delete_
+> source nanolims_demo.sql;    
 
 Exit MySQL
 > exit
 
-Update connection.txt previously mentioned in ‘Security - Where To Store Database Connection & Permissions’ portion of the manual with your newly created user, password, and database name
+Update connection.php previously mentioned in ‘Security - Where To Store Database Connection & Permissions’ portion of the manual with your newly created user, password, and database name
 
-$dbc=@mysqli_connect('localhost','nanolims','[password]','nanolims_demo') or die ('Could not connect to the database because:'.mysqli_connect_error());
+$dbc=@mysqli_connect('localhost','nanolims_test','[password]','nanolims_demo') or die ('Could not connect to the database because:'.mysqli_connect_error());
 
 Go to http://[myipaddress]/[path from document root to nanolims folder]/NanoLIMS/login.php  
 
@@ -195,44 +168,16 @@ Continue onto Create Admin User portion of manual to login and view pre populate
 Sign into your sql database from your ‘Important Accessories’ directory using either your mysql root user or an admin user with full privileges (now located one directory outside of document root Ex: /var/www/Important Accessories)
 > mysql -u [username] -p
 
-Create a new database
-> CREATE DATABASE nanolims;
+Import sql file found in the ‘Important Accessories.zip’ file. A database named 'nanolims_empty'and a user named 'nanolims' (with SELECT, INSERT, UPDATE and DELETE privileges) will be created. Password for 'nanolims' user is set to 'nanolims_password123'. Please open nanolims_empty.sql and change password before importing (shown below). Note this password and username is what will be stored in the connection.php file
 
-Import sql file found in the ‘Important Accessories.zip’ file    
-> USE nanolims;  
-
-> source nanolims_empty.sql;
-
-Create a new user just for NanoLIMS  to use (only if not created for Demo)     
-> CREATE USER 'nanolims'@'localhost' IDENTIFIED BY '[password]'  
-
-Grant permissions to user to the new database  
-> GRANT INSERT ON nanolims.* TO 'nanolims'@'localhost';  
-
-> GRANT SELECT ON nanolims.* TO 'nanolims'@'localhost'; 
-
-> GRANT UPDATE ON nanolims.* TO 'nanolims'@'localhost'; 
-
-> GRANT DELETE ON nanolims.* TO 'nanolims'@'localhost';
-
-_Do to differences in copy/paste functions to MYSQL, ensure ‘ are all apostrophe or all single quotes (and not backticks)_
-
-
-Reload all privileges
->FLUSH PRIVILEGES;
-
-Check grants were successful    
-> SHOW GRANTS FOR 'nanolims'@'localhost';  
-
-Should see: 
-
-[[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/admin/grant_nanolims.PNG]]  
-_*update: should now include GRANT for delete_
+[[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/admin/nanolims_empty.png]]
+    
+> source nanolims_empty.sql;    
 
 Exit MySQL    
 > exit
 
-Update connection.txt previously mentioned in ‘Security - Where To Store Database Connection & Permissions’ portion of the manual with your newly created user, password, and database name
+Update connection.php previously mentioned in ‘Security - Where To Store Database Connection & Permissions’ portion of the manual with your newly created user, password, and database name
 
 $dbc=@mysqli_connect('localhost','nanolims','[password]','nanolims') or die ('Could not connect to the database because:'.mysqli_connect_error());
 
