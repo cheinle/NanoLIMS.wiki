@@ -88,23 +88,74 @@ The words --INSERT-- will appear at the bottom of the screen so you know you are
 
 Because Lightsail uses a GUI we must use special key commands to copy and paste text from your desktop to the lightsail terminal.    
 
-**Go to NanoLIMS website and download the lamp.sh file   
+*    Go to NanoLIMS website and download the lamp.sh file   
 
 [[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/admin/path_to_webroot.png]]
 
-**Open file and highlight and copy entire contents of file    
+*    Open file and highlight and copy entire contents of file    
 [[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/admin/path_to_webroot.png]]
 
-**Click inside Lightsail terminal     
-**Press ctrl key, shift key, and alt key at the same time to bring up Lightsail's copy paste window or clipboard    
-**Right click and select paste to paste contents of lamp.sh to clipboard area    
+*    Click inside Lightsail terminal     
+*    Press ctrl key, shift key, and alt key at the same time to bring up Lightsail's copy paste window or clipboard    
+*    Right click and select paste to paste contents of lamp.sh to clipboard area    
 [[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/admin/path_to_webroot.png]]
-**Press ctrl key, shift key, and alt key at the same time **again** to close Lightsail's clipboard    
-**Click inside terminal window (you should still be in insert mode)    
-**Right-click on mouse to paste contents into file. Use arrow keys on keyboard to scroll to top. To ensure that entire contents were pasted in, make sure top of file reads '#! /bin/bash/'  
-** Press Esc, then type wq and enter to save and quit  
+*    Press ctrl key, shift key, and alt key at the same time **again** to close Lightsail's clipboard    
+*    Click inside terminal window (you should still be in insert mode)    
+*    Right-click on mouse to paste contents into file. Use arrow keys on keyboard to scroll to top. To ensure that entire contents were pasted in, make sure top of file reads '#! /bin/bash/'  
+*    Press Esc, then type wq and enter to save and quit  
 [[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/admin/path_to_webroot.png]] 
-**Type
+*    Type source lamp.sh and press enter
+
+[[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/admin/path_to_webroot.png]] 
+
+*    Answer questions what appear with a yes by typing y and pressing enter
+
+*    Type in password for MySQL root user and press enter. You will be asked to confirm password by typing it again in a similar pink screen. (**Very Important To Remember**) 
+[[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/admin/path_to_webroot.png]] 
+
+*    Enter password for user root: 
+
+Type in the password you just entered in the pink screen and press enter. This will not appear on screen but will be invisible. Do not worry, the password is still being entered.
+
+[[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/admin/path_to_webroot.png]] 
+
+* Answer No for VALIDATE PASSWORD PLUGIN
+
+[[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/admin/path_to_webroot.png]] 
+
+
+* Answer No for Change password for root?
+
+(You will only answer no, because you just set this password on the initial set-up for mysql in pink)
+
+[[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/admin/path_to_webroot.png]] 
+
+
+* Answer Y for Remove anonymous Users?
+
+[[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/admin/path_to_webroot.png]] 
+
+* Answer Y for Disallow root login remotely?
+
+[[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/admin/path_to_webroot.png]] 
+
+* Answer Y for Remove test database and access to it?
+
+[[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/admin/path_to_webroot.png]] 
+
+* Answer Y for Reload privilege tables now?
+
+[[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/admin/path_to_webroot.png]] 
+
+* Answer Y for Do you want to continue? (for php installation)Y
+
+[[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/admin/path_to_webroot.png]] 
+
+
+*    Installation Success!!
+
+[[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/admin/path_to_webroot.png]] 
+
 
 
 
