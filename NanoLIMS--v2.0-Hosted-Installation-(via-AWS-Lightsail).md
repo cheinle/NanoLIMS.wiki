@@ -91,11 +91,9 @@ The words --INSERT-- will appear at the bottom of the screen so you know you are
 
 Because Lightsail uses a GUI we must use special key commands to copy and paste text from your desktop to the lightsail terminal.    
 
-*    Go to NanoLIMS website and download the lamp.sh file   
-   
-[[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/lightsail/path_to_webroot.PNG]]
+*    Go to NanoLIMS wiki (https://github.com/cheinle/NanoLIMS/wiki/lamp.sh)   
 
-*    Open file and highlight and copy entire contents of file    
+*    Highlight and copy entire contents of lamp.sh wiki page      
     
 [[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/lightsail/copy_from_lamp.PNG]]
 
@@ -194,11 +192,9 @@ The words --INSERT-- will appear at the bottom of the screen so you know you are
 
 Because Lightsail uses a GUI we must use special key commands to copy and paste text from your desktop to the lightsail terminal.    
 
-*    Go to NanoLIMS website and download the nanolims.sh file   
-   
-[[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/lightsail/path_to_webroot.PNG]]
+*    Go to NanoLIMS wiki (https://github.com/cheinle/NanoLIMS/wiki/nanolims.sh)   
 
-*    Open file and highlight and copy entire contents of file    
+*    Highlight and copy entire contents of nanolims.sh wiki page    
     
 [[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/lightsail/copy_from_nanolims.PNG]]
 
