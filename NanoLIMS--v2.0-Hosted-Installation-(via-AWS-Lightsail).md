@@ -12,10 +12,12 @@
 
 * Go to https://amazonlightsail.com/   
 * Click on Sign up button    
+    
 [[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/lightsail/lightsail_signup.PNG]]    
 
 * Choose to either sign-up as a new user or use an existing amazon user (note: this can be any amazon account) and follow prompts for user registration if needed.       
 
+    
 [[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/lightsail/lightsail_signup2.PNG]]    
 
 
@@ -38,7 +40,7 @@ Amazon Lightsail comes with many preconfigured AMI's to choose from to help you 
 
 [[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/lightsail/awi_ubuntu1604LTS.PNG]]
 
-*Choose your instance plan
+* Choose your instance plan
 For demon purposes we recommend selecting the cheapest plan at $5/month which will give you a month free (or 750 hours, whichever comes first)    
 
 [[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/lightsail/choose_create.PNG]]
@@ -78,7 +80,8 @@ You are now brought to your Ubuntu instance inside the terminal GUI and signed i
 We will be creating a file using the text editor called vi   
 _Note: Some basic vi commands can be found here (http://cc.iiti.ac.in/vicom.pdf)_
 
-> lamp.sh    
+> lamp.sh   
+ 
 [[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/lightsail/cli_lamp.sh.PNG]]  
 
 *Type i to turn on insert-mode within the vi text editor   
@@ -90,20 +93,23 @@ The words --INSERT-- will appear at the bottom of the screen so you know you are
 Because Lightsail uses a GUI we must use special key commands to copy and paste text from your desktop to the lightsail terminal.    
 
 *    Go to NanoLIMS website and download the lamp.sh file   
-
+   
 [[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/lightsail/path_to_webroot.PNG]]
 
 *    Open file and highlight and copy entire contents of file    
+    
 [[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/lightsail/copy_from_lamp.PNG]]
 
 *    Click inside Lightsail terminal     
 *    Press ctrl key, shift key, and alt key at the same time to bring up Lightsail's copy paste window or clipboard    
-*    Right click and select paste to paste contents of lamp.sh to clipboard area    
+*    Right click and select paste to paste contents of lamp.sh to clipboard area  
+      
 [[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/lightsail/lightsail_clipboard.PNG]]
 *    Press ctrl key, shift key, and alt key at the same time **again** to close Lightsail's clipboard    
 *    Click inside terminal window (you should still be in insert mode)    
 *    Right-click on mouse to paste contents into file. Use arrow keys on keyboard to scroll to top. To ensure that entire contents were pasted in, make sure top of file reads '#! /bin/bash/'  
 *    Press Esc, then type wq and enter to save and quit   
+    
 [[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/lightsail/save_quit.PNG]]
 *    Type source lamp.sh and press enter    
 
@@ -113,7 +119,8 @@ Because Lightsail uses a GUI we must use special key commands to copy and paste 
 
 [[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/lightsail/lamp_install_questions.PNG]] 
 
-*    Type in password for MySQL root user and press enter. You will be asked to confirm password by typing it again in a similar pink screen. (**Very Important To Remember**)    
+*    Type in password for MySQL root user and press enter. You will be asked to confirm password by typing it again in a similar pink screen. (**Very Important To Remember**)  
+      
 [[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/lightsail/mysql_root_password.PNG]]
 
 *    Enter password for user root:     
@@ -134,7 +141,7 @@ Type in the password you just entered in the pink screen and press enter. This w
 
 
 * Answer Y for Remove anonymous Users?    
-
+   
 [[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/lightsail/mysql_anon_users.PNG]]
 
 * Answer Y for Disallow root login remotely?    
