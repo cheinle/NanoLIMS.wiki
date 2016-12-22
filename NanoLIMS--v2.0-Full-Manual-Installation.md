@@ -23,6 +23,8 @@ Production: LAMPP - Apache 2.2.15 , MySQL 5.5.43, PHP 5.5.25, phpmyadmin 4.4.9
 
 _\*assumes mail feature is set up in php configurations (used for password reset, project name approval requests, and user registration)_
 
+_\*user is responsible for appropriate mysql back-ups_
+
 _\*\*for tutorial on installing LAMPP stacks for your specific OS, search for ‘install LAMP stack on [my os]’ in your web browser. Digital Ocean often has good step by step instructions_
 
 # Download Files From Github  
