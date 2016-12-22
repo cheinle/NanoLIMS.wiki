@@ -82,7 +82,7 @@ _Note: Some basic vi commands can be found here (http://cc.iiti.ac.in/vicom.pdf)
 
 > lamp.sh   
  
-[[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/lightsail/cli_lamp.sh.PNG]]  
+[[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/lightsail/cli_lampsh.PNG]]  
 
 *Type i to turn on insert-mode within the vi text editor   
 
@@ -113,7 +113,7 @@ Because Lightsail uses a GUI we must use special key commands to copy and paste 
 [[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/lightsail/save_quit.PNG]]
 *    Type source lamp.sh and press enter    
 
-[[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/lightsail/run_lamp_sh.PNG]] 
+[[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/lightsail/run_lampp_sh.PNG]] 
 
 *    Answer questions what appear with a yes by typing y and pressing enter   
 
@@ -158,11 +158,11 @@ Type in the password you just entered in the pink screen and press enter. This w
 
 * Answer Y for Do you want to continue? (for php installation)    
 
-[[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/lightsail/php_installation_question.PNG]]
+[[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/lightsail/php_install_question.PNG]]
 
 
 *    Installation Success!!    
-[[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/lightsail/lampp_install_success.PNG]]
+[[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/lightsail/lamp_install_success.PNG]]
 
 
 
