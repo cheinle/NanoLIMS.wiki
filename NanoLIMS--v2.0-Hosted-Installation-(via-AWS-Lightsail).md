@@ -6,7 +6,7 @@
 * [Install NanoLIMS](#install-nanolims)
 * [Back-up Instance](#backup-instance)
 * [Restore Instance](#restore-instance)
-* [Disclaimer](#disclaimer)
+* [Miscellaneous Information](#misc-info)
 
 # Sign-up for AWS Lightsail 
 
@@ -257,12 +257,48 @@ http://[public ip]/NanoLIMS/login.php
 
 # Back-up Instance
 
-# Restore Instance 
+*    Log onto your AWS lightsail instance 
 
-# Disclaimer
-Limitations of using AWS Lightsail - Limitation of 200 emails/day
-Bitnami AWS FAQ : 
-AWS Lightsail Documentation: 
+Go to https://amazonlightsail.com/ and login    
+
+*    Click on the instance you would like to manage   
+
+[[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/lightsail/choose_instance_to_manage.PNG]]
+
+*    Select Snapshots from menu    
+
+[[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/lightsail/choose_snapshots.PNG]]
+
+*    Click on Create Snapshot    
+
+[[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/lightsail/create_snapshots.PNG]]
+
+*    Wait while snapshot is created   
+
+[[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/lightsail/snapshot_wait.PNG]] 
+
+# Restore Instance    
+
+*    Log onto your AWS lightsail instance 
+
+Go to https://amazonlightsail.com/ and login    
+
+*    Click on the instance you would like to manage   
+
+[[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/lightsail/choose_instance_to_manage.PNG]]
+
+*    Select Snapshots from menu    
+
+[[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/lightsail/choose_snapshots.PNG]]   
+
+*    Select which Snapshot you want to restore and select restore    
+
+[[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/lightsail/choose_snapshots.PNG]]   
+
+# Miscellaneous Information
+Note: Limitations of using AWS Lightsail - Limitation of 200 emails/day    
+Bitnami AWS FAQ :  bitnami documenation for aws (https://docs.bitnami.com/aws/faq/)    
+AWS Lightsail Documentation: aws documenation (https://lightsail.aws.amazon.com/ls/docs/all)    
 
 
 
