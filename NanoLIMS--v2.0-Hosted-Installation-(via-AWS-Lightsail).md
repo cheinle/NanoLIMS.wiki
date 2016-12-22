@@ -1,4 +1,5 @@
 #Table of Contents
+_Note: Installation requires sudo user privileges. Requirement met by AWS users_  
 
 * [Sign-up for AWS Lightsail](#signup-aws-lightsail) 							
 * [Choose From Pre-configured AMI](#ami)
