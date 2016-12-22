@@ -291,9 +291,9 @@ Go to https://amazonlightsail.com/ and login
 
 [[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/lightsail/choose_snapshots.PNG]]   
 
-*    Select which Snapshot you want to restore and select restore    
+*    Select which Snapshot you want to restore and select 'Create new instance'   
 
-[[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/lightsail/choose_snapshots.PNG]]   
+[[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/lightsail/restore_from_snapshots.PNG]]   
 
 # Miscellaneous Information
 Note: Limitations of using AWS Lightsail - Limitation of 200 emails/day    
