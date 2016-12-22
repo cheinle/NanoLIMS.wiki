@@ -29,18 +29,18 @@ You should now be logged in and on the Amazon Lightsail homepage
 
 # Choose From Pre-configured AMI
 
-Amazon Lightsail comes with many preconfigured AMI's to choose from to help you quickly get set-up and running. We will only explore two different AMI's. 
+Amazon Lightsail comes with many preconfigured AMI's to choose from to help you quickly get set-up and running. We will only explore two different AMI's. LAMP Stack (5.6.27) and Ubuntu 16.04 LTS (Choose one of these two options). 
 
-* LAMP Stack (5.6.27) - pre-configured APPS + OS using Bitnami's LAMP stack configuration on Ubuntu 14.0    
+* Option 1) LAMP Stack (5.6.27) - pre-configured APPS + OS using Bitnami's LAMP stack configuration on Ubuntu 14.0    
 
 [[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/lightsail/awi_lamp.PNG]]    
 
 
-* Ubuntu 16.04 LTS    - pre-configured OS using Ubuntu 16.04 LTS. Uses traditional Ubuntu filesystem. (You will need to install LAMP stack. Recommended to use NanoLIMS's lamp.sh script provided)     
+* Option 2 ) Ubuntu 16.04 LTS - pre-configured OS using Ubuntu 16.04 LTS. Uses traditional Ubuntu filesystem. (You will need to install LAMP stack. Recommended to use NanoLIMS's lamp.sh script provided)     
 
 [[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/lightsail/awi_ubuntu1604LTS.PNG]]
 
-* Choose your instance plan
+* Next: Choose your instance plan
 For demon purposes we recommend selecting the cheapest plan at $5/month which will give you a month free (or 750 hours, whichever comes first)    
 
 [[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/lightsail/choose_create.PNG]]
@@ -53,21 +53,21 @@ Currently Lightsail is only avaible in US regions. However, we did not see any p
 
 Once you click create you will wait as your instance is created for you. Once it is ready, instance will appear under 'Resources' and text saying that it is running
 
-Click on vertical elipses to bring up the menu for your instance
-Click on 'manage'    
+* Click on vertical elipses to bring up the menu for your instance    
+* Click on 'manage'        
 
 [[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/lightsail/manage_image.PNG]]
 
-You are now brought to your instance main page where you will note your public IP (here is: 52.87.214.117). This will be used to access NanoLIMS in your web browser.    
+You are now brought to your instance main page where you will note your public IP (Example here: 52.87.214.117). This will be used later to access NanoLIMS in your web browser.    
+
+Ex: http://52.87.214.117/NanoLIMS/login.php    
 
 [[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/lightsail/instance_info.PNG]]
 
-Ex: http://52.87.214.117/NanoLIMS/login.php
-
 # Install Lamp Stack (optional)
-If you selected to use the Ubuntu 16.04 LTS AMI, you must now install build a complete LAMP stack. 
+If you selected to use the Ubuntu 16.04 LTS AMI, you must now install build a complete LAMP stack. Suggested install instructions below   
 
-*Connect to your instance through SSH by clicking the orange 'Connect using SSH' button. _(This will open a web GUI of your terminal connecting to your instance_    
+*   Connect to your instance through SSH by clicking the orange 'Connect using SSH' button. _(This will open a web GUI of your terminal connecting to your instance_    
 
 [[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/lightsail/connect_ssh.PNG]]
 
@@ -75,12 +75,11 @@ You are now brought to your Ubuntu instance inside the terminal GUI and signed i
 
 [[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/lightsail/ubuntu_welcome.PNG]]
 
-*Create a file named lamp.sh
+*    Create a file named lamp.sh
 
-We will be creating a file using the text editor called vi   
+We will be creating a file using the text editor called vi  
+ 
 _Note: Some basic vi commands can be found here (http://cc.iiti.ac.in/vicom.pdf)_
-
-> vi lamp.sh   
  
 [[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/lightsail/cli_lampsh.PNG]]  
 
@@ -101,13 +100,13 @@ Because Lightsail uses a GUI we must use special key commands to copy and paste 
 [[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/lightsail/copy_from_lamp.PNG]]
 
 *    Click inside Lightsail terminal     
-*    Press ctrl key, shift key, and alt key at the same time to bring up Lightsail's copy paste window or clipboard    
+*    Press ctrl key, shift key, and alt key at the same time to bring up Lightsail's copy paste window (i.e. clipboard)    
 *    Right click and select paste to paste contents of lamp.sh to clipboard area  
       
 [[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/lightsail/lightsail_clipboard.PNG]]
 *    Press ctrl key, shift key, and alt key at the same time **again** to close Lightsail's clipboard    
 *    Click inside terminal window (you should still be in insert mode)    
-*    Right-click on mouse to paste contents into file. Use arrow keys on keyboard to scroll to top. To ensure that entire contents were pasted in, make sure top of file reads '#! /bin/bash/'  
+*    Right-click on mouse to paste contents into file. Use arrow keys on keyboard to scroll to top. To ensure that entire contents were pasted in, make sure top of file reads '#! /bin/bash/'  (_If paste was not successful, press esc, then q! to quit. Start over at vi lamp.sh_)    
 *    Press Esc, then type wq and enter to save and quit   
     
 [[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/lightsail/save_quit.PNG]]
@@ -115,7 +114,7 @@ Because Lightsail uses a GUI we must use special key commands to copy and paste 
 
 [[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/lightsail/run_lampp_sh.PNG]] 
 
-*    Answer questions what appear with a yes by typing y and pressing enter   
+*    Answer questions which appear with a [Y/n] option by typing y and pressing enter   
 
 [[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/lightsail/lamp_install_questions.PNG]] 
 
@@ -184,8 +183,6 @@ You are now brought to your Ubuntu instance inside the terminal GUI and signed i
 
 We will be creating a file using the text editor called vi   
 _Note: Some basic vi commands can be found here (http://cc.iiti.ac.in/vicom.pdf)_
-
-> vi nanolims.sh   
  
 [[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/lightsail/cli_nanolimssh.PNG]]  
 
@@ -225,11 +222,11 @@ Installation will now proceed. When asked 'Do you want to continue? [Y/n]' type 
 
 *    Type Y for all subsequent questions which ask [Y/n]
 
-*    When asked 'What platform are you using? [bitnami, ubuntu16,other] "' type in one of the 3 options and press enter
+*    When asked 'What platform are you using? [bitnami, ubuntu16,other]' type in one of the 3 options and press enter
     
- **bitnami** - choose if you are using the amazon image LAMP Stack 5.6.27  (script will assume special bitnami file structure)    
+ **bitnami** - choose if you are using the amazon image LAMP Stack 5.6.27  (script will assume unique bitnami file structure)    
  **ubuntu16** - choose if you are using amazon image Ubuntu 16.04 LTS    
-  **other** - choose if you are using another version of Ubuntu (you will need to supply path to webroot and path to php.ini . Please consult your web host documentation for details. Note you will also need to be logged on with a user who has sudo privileges.)    
+  **other** - choose if you are using another version of Ubuntu _(you will need to supply path to webroot and path to php.ini . Please consult your web host documentation for details. Note you will also need to be logged on with a user who has sudo privileges.)_    
 
 *    If asked for mysql root password    
 
@@ -256,7 +253,7 @@ http://[public ip]/NanoLIMS/login.php
 [[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/lightsail/view_in_browser.PNG]]
 
 
-*    See NanoLIMS v2.0 Manual for Admins to continue set-up
+*    See [NanoLIMS v2.0 Manual For Admin](https://github.com/cheinle/NanoLIMS/wiki/NanoLIMS-v2.0-Manual-For-Admin) to continue set-up
 
 # Back-up Instance
 
