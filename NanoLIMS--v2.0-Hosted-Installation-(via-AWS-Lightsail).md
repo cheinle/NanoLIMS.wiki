@@ -7,6 +7,7 @@
 * [Back-up Instance](#backup-instance)
 * [Restore Instance](#restore-instance)
 * [Miscellaneous Information](#misc-info)
+* [Disclaimer](#disclaimer)
 
 # Sign-up for AWS Lightsail 
 
@@ -297,5 +298,6 @@ Bitnami AWS FAQ :  bitnami documenation for aws (https://docs.bitnami.com/aws/fa
 AWS Lightsail Documentation: aws documenation (https://lightsail.aws.amazon.com/ls/docs/all)    
 
 
-
+# Disclaimer
+All NanoLIMS users are responsible for their own data security. Please take any necessary extra precautions to reduce the inherent risk involved with database exposure to the internet such as SQLi and xxs attacks. NanoLIMS utilizes prepared statements and htmlspecialchars to help protect against these attacks. However, NanoLIMS has been created for a closed internet connection and has not been rigorously tested against these types of attacks Please backup all database information as needed
  
