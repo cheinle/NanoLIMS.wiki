@@ -158,7 +158,7 @@ Exit MySQL
 
 Update connection.php previously mentioned in ‘Security - Where To Store Database Connection & Permissions’ portion of the manual with your newly created user, password, and database name
 
-$dbc=@mysqli_connect('localhost','nanolims_test','[password]','nanolims_demo') or die ('Could not connect to the database because:'.mysqli_connect_error());
+$dbc=@mysqli_connect('localhost','nanolims_test','[password]','nanolims_demo') or die ('Could not connect to the database because:'.mysqli_connect_error());mysqli_query($dbc, "SET SESSION sql_mode = ''");
 
 Go to http://[myipaddress]/[path from document root to nanolims folder]/NanoLIMS/login.php  
 
@@ -186,7 +186,7 @@ Exit MySQL
 
 Update connection.php previously mentioned in ‘Security - Where To Store Database Connection & Permissions’ portion of the manual with your newly created user, password, and database name
 
-$dbc=@mysqli_connect('localhost','nanolims','[password]','nanolims_empty') or die ('Could not connect to the database because:'.mysqli_connect_error());
+$dbc=@mysqli_connect('localhost','nanolims','[password]','nanolims_empty') or die ('Could not connect to the database because:'.mysqli_connect_error()); mysqli_query($dbc, "SET SESSION sql_mode = ''");
 
 Go to http://[myipaddress]/[path from document root to nanolims folder]/NanoLIMS/login.php  
 
