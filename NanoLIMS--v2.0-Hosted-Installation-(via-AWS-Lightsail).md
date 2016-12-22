@@ -80,7 +80,7 @@ You are now brought to your Ubuntu instance inside the terminal GUI and signed i
 We will be creating a file using the text editor called vi   
 _Note: Some basic vi commands can be found here (http://cc.iiti.ac.in/vicom.pdf)_
 
-> lamp.sh   
+> vi lamp.sh   
  
 [[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/lightsail/cli_lampsh.PNG]]  
 
@@ -162,13 +162,101 @@ Type in the password you just entered in the pink screen and press enter. This w
 
 
 *    Installation Success!!    
-[[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/lightsail/lamp_install_success.PNG]]
+
+[[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/lightsail/lamp_install_success.PNG]]    
+
+*   Close window using normal Windows or Mac methods    
 
 
+# Install NanoLIMS    
+
+_If you selected to use the Ubuntu 16.04 LTS AMI please make sure you installed LAMP stack as noted above_
+
+*Connect to your instance through SSH by clicking the orange 'Connect using SSH' button. _(This will open a web GUI of your terminal connecting to your instance_    
+
+[[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/lightsail/connect_ssh.PNG]]
+
+You are now brought to your Ubuntu instance inside the terminal GUI and signed in automatically as user 'Ubuntu'. You are currently in your home directory. We will be creating a file named lamp.sh and inputting the contents of the NanoLIMS file of the same name (nanolims.sh). This installation is interactive.     
+
+[[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/lightsail/ubuntu_welcome.PNG]]
+
+*Create a file named nanolims.sh
+
+We will be creating a file using the text editor called vi   
+_Note: Some basic vi commands can be found here (http://cc.iiti.ac.in/vicom.pdf)_
+
+> vi nanolims.sh   
+ 
+[[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/lightsail/cli_nanolimssh.PNG]]  
+
+*Type i to turn on insert-mode within the vi text editor   
+
+The words --INSERT-- will appear at the bottom of the screen so you know you are now ready and able to insert text to the page    
+
+[[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/lightsail/vi_insert.PNG]]  
+
+Because Lightsail uses a GUI we must use special key commands to copy and paste text from your desktop to the lightsail terminal.    
+
+*    Go to NanoLIMS website and download the nanolims.sh file   
+   
+[[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/lightsail/path_to_webroot.PNG]]
+
+*    Open file and highlight and copy entire contents of file    
+    
+[[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/lightsail/copy_from_nanolims.PNG]]
+
+*    Click inside Lightsail terminal     
+*    Press ctrl key, shift key, and alt key at the same time to bring up Lightsail's copy paste window or clipboard    
+*    Right click and select paste to paste contents of lamp.sh to clipboard area  
+      
+[[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/lightsail/lightsail_clipboard.PNG]]
+*    Press ctrl key, shift key, and alt key at the same time **again** to close Lightsail's clipboard    
+*    Click inside terminal window (you should still be in insert mode)    
+*    Right-click on mouse to paste contents into file. Use arrow keys on keyboard to scroll to top. To ensure that entire contents were pasted in, make sure top of file reads '#! /bin/bash/'  (else press esc, then type q! to start again at vi nanolims.sh)
+*    Press Esc, then type wq and enter to save and quit   
+    
+[[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/lightsail/save_quit.PNG]]
+
+*    Type source nanolims.sh and press enter  
+
+Installation will now proceed. When asked 'Do you want to continue? [Y/n]' type Y and press enter
+ 
+[[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/lightsail/first_nanolimssh_question.PNG]]
+
+*    Type Y for all subsequent questions which ask [Y/n]
+
+*    When asked 'What platform are you using? [bitnami, ubuntu16,other] "' type in one of the 3 options and press enter
+    
+**bitnami** - choose if you are using the amazon image LAMP Stack 5.6.27  (script will assume special bitnami file structure)    
+**ubuntu16** - choose if you are using amazon image Ubuntu 16.04 LTS    
+**other** - choose if you are using another version of Ubuntu (you will need to supply path to webroot and path to php.ini . Please consult your web host documentation for details. Note you will also need to be logged on with a user who has sudo privileges.)    
+
+*    If asked for mysql root password    
+
+**bitnami** - This is N/A. Script will pull mysql root password automatically    
+**ubuntu16** - If you used the AWS Ubuntu 16.04 LTS AMI, please supply the root password you created in the previous section (assues you used lamp.sh to set up LAMP stack)    
+**other** - User will need to supply previously set-up mysql root password    
+
+_(Note : no characters will display when you type (will be invisible))_  
+
+[[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/lightsail/mysql_root_password.PNG]]
+   
+*    When asked to Please enter a new nanolims mysql db password    
+
+Select any new password and press enter. This will be your new password for your mysql nanolims_test user . _(Note : no characters will display when you type (will be invisible))_   
+
+[[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/lightsail/new_nanolims_password.PNG]]
+
+*    View NanoLIMS
+
+Using Public IP address found on your instance main page, go to your browser and type - 
+
+http://[public ip]/NanoLIMS/login.php   
+
+[[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/lightsail/view_in_browser.PNG]]
 
 
-
-# Install NanoLIMS
+*    See NanoLIMS v2.0 Manual for Admins to continue set-up
 
 # Back-up Instance
 
