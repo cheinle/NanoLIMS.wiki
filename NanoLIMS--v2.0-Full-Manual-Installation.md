@@ -120,24 +120,13 @@ Ex: > cd /var/www/html/nanolims/
 Replace ‘include('/my/connection/path/example_connection.php');’ to the path where your new connection.php is stored and save    
 Ex: include('/var/www/nanolims_config/connection.php');    
 
-### Ensure read and write access for the following files for user ‘other’:
-(Each command assumes you are in nanolims directory and that you have the correct system privileges to edit file permissions)
+### Change owner of files for NanoLIMS writable files to apache's php user ('www-data' for Ubuntu and 'apache' for Centos)
 
-* /sequencing/
+> sudo chown -R www-data:www-data [path to webroot]/NanoLIMS/sequencing/sequencing_form.xlsx    
+> sudo chown -R www-data:www-data [path to webroot]/query_samples/nanolims_export.txt    
+> sudo chown -R www-data:www-data [path to webroot]/query_samples/nanolims_user_created_export.txt    
+> sudo chown -R www-data:www-data [path to webroot]/labels/nanolims_labels.txt    
 
-> cd sequencing/
-> chmod o+rw sequencing_form.xlsx
-
-* /query_samples/
-
-> cd query_samples/
-> chmod o+rw nanolims_export.txt    
-> chmod o+rw nanolims_user_created_export.txt
-
-* /labels/
-
-> cd labels/
-> chmod o+rw nanolims_labels.txt
 
 # Upload Database Structure
 ## DEMO:Import nanolims_demo.sql to MYSQL
