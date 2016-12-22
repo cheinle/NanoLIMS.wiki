@@ -1,18 +1,9 @@
 #Table of Contents
+_Note: Installation requires sudo user privileges_   
 
 * [Install Apache MySQL and PHP](#install-apache-mysql-and-php) 							
 * [Download Files From Github](#download-files-from-github)
 * [Security - Where To Store Passwords](#security---where-to-store-database-connection--permissions-)
-* [Creating Admin User](#creating-admin-user)
-* [Creating More Users](#creating-more-users)
-* [How to Customize Colors and Homepage Picture](#how-to-customize-colors-and-homepage-picture)
-* [Set-up Freezer Storage](#set-up-freezer-storage)
-* [Set-up Sample Types](#set-up-sample-types)
-* [Approve Project Names As Needed](#approve-project-names-as-needed)
-* [Add Dropdown Options](#add-dropdown-options)
-* [Update Dropdown Options](#update-dropdown-options)
-* [Delete Dropdown Options](#delete-dropdown-options)
-* [Create Custom Fields](#create-custom-fields)
 * [Disclaimer](#disclaimer)
 
 # Install Apache MySQL and PHP
@@ -27,6 +18,11 @@ _\*user is responsible for appropriate mysql back-ups_
 
 _\*\*for tutorial on installing LAMPP stacks for your specific OS, search for ‘install LAMP stack on [my os]’ in your web browser. Digital Ocean often has good step by step instructions_
 
+[Ubuntu 16.04 LAMP Installation](https://www.digitalocean.com/community/tutorials/how-to-install-linux-apache-mysql-php-lamp-stack-on-ubuntu-16-04)    
+
+[Ubuntu 14.04 LAMP Installation](https://www.digitalocean.com/community/tutorials/how-to-install-lamp-on-ubuntu-14-04-quickstart)
+
+[Centos 6 LAMP Installation](https://www.digitalocean.com/community/tutorials/how-to-install-linux-apache-mysql-php-lamp-stack-on-centos-6)
 # Download Files From Github  
 Grab zip file of the NanoLIMS repository from Github  
 Open your web browser and go to https://github.com/cheinle/NanoLIMS  
