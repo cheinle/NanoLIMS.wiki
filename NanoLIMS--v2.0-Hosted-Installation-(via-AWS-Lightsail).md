@@ -236,6 +236,10 @@ _(Note : no characters will display when you type (will be invisible))_
 
 [[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/lightsail/mysql_root_password_nanolims.PNG]]
    
+*    User will be asked, "Would you like to install NanoLIMS Demo [Y/N]"? Please answer with Y or N.   
+Y - will install NanoLIMS demo which comes pre-populated with example projects and samples.    
+N - will install the an empty NanoLIMS    
+
 *    When asked to Please enter a new nanolims mysql db password    
 
 Select any new password and press enter. This will be your new password for your mysql nanolims_test user . _(Note : no characters will display when you type (will be invisible))_   
