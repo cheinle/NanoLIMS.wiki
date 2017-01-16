@@ -48,7 +48,7 @@ Once a new pooled sample is created, it can be changed to other sample types wit
 Samplers of pooled samples have a start and end time of 01:00:00
 
 # Sequencing
-Sequencing info is output to the standard Illumina Clarity LIMS Gold Sample form. The database comes pre-populated with options for sequencing. Dropdowns can be updated but fields cannot currently be added or removed
+Sequencing info is output to the standard Illumina Clarity LIMS Run Manager Sample form. The database comes pre-populated with options for sequencing. Dropdowns can be updated but fields cannot currently be added or removed
 
 # Plugins and Templates Included
 * Php Excel - https://phpexcel.codeplex.com/
