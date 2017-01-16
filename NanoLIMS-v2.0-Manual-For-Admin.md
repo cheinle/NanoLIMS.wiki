@@ -10,6 +10,7 @@
 * [Update Dropdown Options](#update-dropdown-options)
 * [Delete Dropdown Options](#delete-dropdown-options)
 * [Create Custom Fields](#create-custom-fields)
+* [Notes for Admin](#notes-for-admin)
 
 # Creating Admin User	
 In your web browser go to http://[myipaddress]/[path from document root to nanolims folder]/NanoLIMS/login.php 
@@ -224,4 +225,20 @@ Select if the new field is to be required input for each sample.
 _**Created Fields can be edited and visibility changed (non-permanent delete) using the ‘Update Dropdown Options’ and ‘Change Visibility’ functions as noted above_
 
 [[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/admin/create_sample_fields.PNG]]
+
+
+# Notes for Admin
+
+* Blank-Sterilization sample types are currently are set to have no sampling duration regardless of what is input
+
+* No Sample Deletion - Samples cannot be deleted via the web-ui at this time. However, samples entries that were entered incorrectly or by mistake can be edited using the 'update samples' option to change many fields including date/time, project name, project type, and sample number (as long as it does not exist already for the given project)
+
+* Read submission recording - Read submission function is only for keeping a record of reads submitted public database, it does not actually create the formal submission of the reads to that database
+
+* No Sequencing submission update - Currently there is no form to update past sequencing submission info
+
+* There is no admin log file
+
+_Please see [NanoLIMS v2.0 Manual For Developers](https://github.com/cheinle/NanoLIMS/wiki/NanoLIMS-v2.0-Manual-For-Developers) for more information_
+
 
