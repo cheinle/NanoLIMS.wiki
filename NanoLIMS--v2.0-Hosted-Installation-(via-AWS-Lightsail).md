@@ -207,7 +207,7 @@ Because Lightsail uses a GUI we must use special key commands to copy and paste 
 [[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/lightsail/lightsail_clipboard.PNG]]
 *    Press ctrl key, shift key, and alt key at the same time **again** to close Lightsail's clipboard    
 *    Click inside terminal window (you should still be in insert mode)    
-*    Right-click on mouse to paste contents into file. Use arrow keys on keyboard to scroll to top. To ensure that entire contents were pasted in, make sure top of file reads '#! /bin/bash/'  (else press esc, then type q! to start again at vi nanolims.sh)
+*    Right-click on mouse to paste contents into file. Use arrow keys on keyboard to scroll to top. To ensure that entire contents were pasted in, use up arrow to scroll to the top of the page and make sure top of file reads '#! /bin/bash/'  (else press esc, then type q! to start again at vi nanolims.sh)
 *    Press Esc, then type wq and enter to save and quit   
     
 [[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/lightsail/save_quit.PNG]]
