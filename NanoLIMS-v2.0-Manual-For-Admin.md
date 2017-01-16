@@ -239,6 +239,8 @@ _**Created Fields can be edited and visibility changed (non-permanent delete) us
 
 * There is no admin log file
 
+* Admin is responsible for appropriate database back-up (If using suggested AWS LightSail, follow snap-shot instructions)
+
 _Please see [NanoLIMS v2.0 Manual For Developers](https://github.com/cheinle/NanoLIMS/wiki/NanoLIMS-v2.0-Manual-For-Developers) for more information_
 
 
