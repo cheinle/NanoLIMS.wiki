@@ -13,20 +13,26 @@ if [ "$platform" = "bitnami" ]; then
 sudo echo "sendmail_path = \"env -i /usr/sbin/sendmail -t -i\"" >> /home/bitnami/stack/php/etc/php.ini    
 outside_webroot="/home/bitnami"    
 webroot="/home/bitnami/htdocs"    
+\#Restart all the installed services to verify that everything is installed properly    
+sudo /opt/bitnami/ctlscript.sh restart    
 elif [ "$platform" = "ubuntu16" ]; then    
 sudo echo "sendmail_path = \"env -i /usr/sbin/sendmail -t -i\"" | sudo tee -a /etc/php/7.0/apache2/php.ini > /dev/null    
 outside_webroot="/var/www"    
 webroot="/var/www/html"    
+\#Restart all the installed services to verify that everything is installed properly    
+sudo systemctl restart apache2    
+sudo systemctl restart mysql   
 else    
 read -p "What is the path to your php.ini file? [ex:/etc/php[#]/apache2/php.ini] : " php_ini_path    
 sudo echo "sendmail_path = \"env -i /usr/sbin/sendmail -t -i\"" | sudo tee -a $php_ini_path > /dev/null    
 read -p "What is the path to your webroot? [ex:/var/www/html] : " webroot    
-read -p "What is the path to one directory outside webroot? [ex:/var/html] : " outside_webroot    
+read -p "What is the path to one directory outside webroot? [ex:/var/html] : " outside_webroot   
+\#Restart all the installed services to verify that everything is installed properly    
+sudo apache2ctl restart   
+sudo service mysqld restart    
 fi    
 
-\#Restart all the installed services to verify that everything is installed properly    
-sudo systemctl restart apache2    
-sudo systemctl restart mysql    
+   
 
 \#Change directory to web root    
 cd $webroot    
@@ -56,7 +62,7 @@ else
 read -s -p "Please enter your mysql root password : " password    
 fi    
 
-\#Check if installing demo version or regular
+\#Check if installing demo version or regular    
 read -p "Would you like to install NanoLIMS Demo?[Y/N]: " demo    
 if [ "$demo" = "Y" ]; then    
 \#Create Nanolims db and user    
