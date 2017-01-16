@@ -3,7 +3,7 @@ _Note: Installation requires sudo user privileges. Requirement met by AWS users_
 
 * [Sign-up for AWS Lightsail](#signup-aws-lightsail) 							
 * [Choose From Pre-configured AMI](#ami)
-* [Install LAMP Stack (optional)](#install-lamp)
+* [Install LAMP Stack (optional)](#install-lamp-stack-optional)
 * [Install NanoLIMS](#install-nanolims)
 * [Back-up Instance](#backup-instance)
 * [Restore Instance](#restore-instance)
