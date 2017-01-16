@@ -9,20 +9,29 @@ _Note: Installation requires sudo user privileges_
 # Install Apache MySQL and PHP
 NanoLIMS tested using XAMPP on Windows 7 & 8 and LAMPP stack on CentOS release 6.6 (Final)
 
-Development: XAMPP v3.2.1 - Apache 2.4.10, MySQL 5.6.20, PHP 5.5.15, phpmyadmin 4.2.7.1  
-Production: LAMPP - Apache 2.2.15 , MySQL 5.5.43, PHP 5.5.25, phpmyadmin 4.4.9  
+Development: XAMPP v3.2.1 - Apache 2.4.10, MySQL 5.6.20 (no STRICT_TRANS_TABLES mode), PHP 5.5.15 (with mysqli module), phpmyadmin 4.2.7.1  
+Production: LAMPP - Apache 2.2.15 , MySQL 5.5.43 (no STRICT_TRANS_TABLES mode), PHP 5.5.25 (with mysqli module), phpmyadmin 4.4.9  
 
-_\*assumes mail feature is set up in php configurations (used for password reset, project name approval requests, and user registration)_
 
-_\*user is responsible for appropriate mysql back-ups_
 
-_\*\*for tutorial on installing LAMPP stacks for your specific OS, search for ‘install LAMP stack on [my os]’ in your web browser. Digital Ocean often has good step by step instructions_
+**Instructions Assume the Following:**
 
-[Ubuntu 16.04 LAMP Installation](https://www.digitalocean.com/community/tutorials/how-to-install-linux-apache-mysql-php-lamp-stack-on-ubuntu-16-04)    
+*  LAMPP stack is already installed and set-up ** 
+*  Mail feature is set up in php configurations (used for password reset, project name approval requests, and user registration)
 
-[Ubuntu 14.04 LAMP Installation](https://www.digitalocean.com/community/tutorials/how-to-install-lamp-on-ubuntu-14-04-quickstart)
+* Php includes mysqli module and MYSQL does not use STRICT_TRANS_TABLES mode
 
-[Centos 6 LAMP Installation](https://www.digitalocean.com/community/tutorials/how-to-install-linux-apache-mysql-php-lamp-stack-on-centos-6)
+* User is responsible for appropriate mysql back-ups and db security
+
+ _\*\*for tutorial on installing LAMPP stacks for your specific OS, search for ‘install LAMP stack on [my os]’ in your web browser. Digital Ocean often has good step by step instructions_
+
+    *[Ubuntu 16.04 LAMP Installation](https://www.digitalocean.com/community/tutorials/how-to-install-linux-apache-mysql-php-lamp-stack-on-ubuntu-16-04)    
+
+    *[Ubuntu 14.04 LAMP Installation](https://www.digitalocean.com/community/tutorials/how-to-install-lamp-on-ubuntu-14-04-quickstart)
+
+    *[Centos 6 LAMP Installation](https://www.digitalocean.com/community/tutorials/how-to-install-linux-apache-mysql-php-lamp-stack-on-centos-6)
+
+
 # Download Files From Github  
 Grab zip file of the NanoLIMS repository from Github  
 Open your web browser and go to https://github.com/cheinle/NanoLIMS  
