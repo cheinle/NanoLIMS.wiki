@@ -70,7 +70,7 @@ mysql --user="root" --password="$password" --execute="source nanolims_demo.sql"
 
 \#Change Nanolims db password    
 read -s -p "Please enter a new nanolims mysql db password : " new_password    
-mysql --user="root" --password="$password" --execute="use mysql;update mysql.user set     authentication_string=password('$new_password') where User='nanolims_test';FLUSH PRIVILEGES;"    
+mysql --user="root" --password="$password" --execute="SET PASSWORD FOR 'nanolims_test'@'localhost' = PASSWORD('$new_password');FLUSH PRIVILEGES;"    
 
 \#Create connection.php and edit database_connection.php. Remove strict mode
 config_path=$(pwd)    
@@ -82,7 +82,7 @@ mysql --user="root" --password="$password" --execute="source nanolims_empty.sql"
 
 \#Change Nanolims db password    
 read -s -p "Please enter a new nanolims mysql db password : " new_password    
-mysql --user="root" --password="$password" --execute="use mysql;update mysql.user set     authentication_string=password('$new_password') where User='nanolims';FLUSH PRIVILEGES;"    
+mysql --user="root" --password="$password" --execute="SET PASSWORD FOR 'nanolims'@'localhost' = PASSWORD('$new_password');FLUSH PRIVILEGES;"    
 
 \#Create connection.php and edit database_connection.php. Remove strict mode    
 config_path=$(pwd)    
