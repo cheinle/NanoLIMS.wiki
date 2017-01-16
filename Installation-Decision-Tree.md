@@ -8,4 +8,4 @@
 
 <img src="https://docs.google.com/drawings/d/18nvQsv37nzHn4TGkGvZKSUTyw7hyXd4cNDNpgQ-VW2M/pub?w=960&amp;h=720">
 
-_Note: If full installation users are using Ubuntu 14 or 16, users can use instructions from [NanoLIMS v2.0 Hosted Installation (via AWS Lightsail)](https://github.com/cheinle/NanoLIMS/wiki/NanoLIMS--v2.0-Hosted-Installation-(via-AWS-Lightsail)) starting at 'Install Lamp Stack (Optional)' to automate lamp installation and NanoLIMS deployment. User must have sudo rights for install_
+_Note: If full installation users are using Ubuntu 14 or 16, users should be able to use instructions from [NanoLIMS v2.0 Hosted Installation (via AWS Lightsail)](https://github.com/cheinle/NanoLIMS/wiki/NanoLIMS--v2.0-Hosted-Installation-(via-AWS-Lightsail)) starting at 'Install Lamp Stack (Optional)' to automate lamp installation and NanoLIMS deployment. User must have sudo rights for install_
