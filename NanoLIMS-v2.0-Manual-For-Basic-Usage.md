@@ -12,6 +12,7 @@
 * [Recording and Viewing Sequencing Submission Info](#recording-and-viewing-sequencing-submission-info)
 * [Label Making](#label-making)
 * [FAQ](#faq)
+* [Notes for Users](#notes-for-users)
 
 # User Registration
 In your web browser go to http://youripaddress.com/login.php and select ‘Create an account’
@@ -66,6 +67,8 @@ ii)
 Click on alternate tabs to fill in remaining info for sample. Please note that some User Created Fields will be required
 
 [[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/user/form_insert_v2.PNG]]
+
+**Note: Samples cannot be deleted via the web-ui at this time. However, samples entries that were entered incorrectly or by mistake can be edited using the 'update samples' option to change many fields including date/time, project name, project type, and sample number (as long as it does not exist already for the given project)
 
 # Updating Samples
 Select ‘Sample Management’ from toolbar. Select ‘Update Sample’ from dropdown menu 
@@ -304,3 +307,13 @@ FAQ can be found on the main toolbar as ‘FAQ’
 FAQ can be edited by admin in FAQ.php  
 
 FAQ will come with a few basic questions but will need to be updated to suit the user's own lab needs 
+
+# Notes for Users 
+
+* Blank-Sterilization sample types are currently are set to have no sampling duration regardless of what is input
+
+* No Sample Deletion - Samples cannot be deleted via the web-ui at this time. However, samples entries that were entered incorrectly or by mistake can be edited using the 'update samples' option to change many fields including date/time, project name, project type, and sample number (as long as it does not exist already for the given project)
+
+* Read submission recording - Read submission function is only for keeping a record of reads submitted public database, it does not actually create the formal submission of the reads to that database
+
+* No Sequencing submission update - Currently there is no form to update past sequencing submission info
