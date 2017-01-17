@@ -49,7 +49,7 @@ Select 'Update User Login'
 Change Login Allow (Y/N) to 'Yes' for new user   
 If User role is not set to 'Admin', switch at this time to make yourself an Admin  
 
-[[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/admin/update_login_info_user.PNG]]  
+[[https://raw.githubusercontent.com/cheinle/NanoLIMS/master/images/wiki/admin/update_login_info _user.PNG]]  
 
 ###Deactivate Default NanoLIMS Admin User    
 Go to 'Admin Tools'    
