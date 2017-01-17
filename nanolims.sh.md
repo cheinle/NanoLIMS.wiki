@@ -72,7 +72,7 @@ mysql --user="root" --password="$password" --execute="source nanolims_demo.sql"
 read -s -p "Please enter a new nanolims mysql db password : " new_password    
 mysql --user="root" --password="$password" --execute="SET PASSWORD FOR 'nanolims_test'@'localhost' = PASSWORD('$new_password');FLUSH PRIVILEGES;"    
 
-\#Create connection.php and edit database_connection.php. Remove strict mode
+\#Create connection.php and edit database_connection.php. Remove strict mode    
 config_path=$(pwd)    
 echo "<?php \$dbc =@mysqli_connect('localhost','nanolims_test','$new_password','nanolims_demo') or die ('Could not connect to the database because:'.mysqli_connect_error()); mysqli_query(\$dbc, \"SET SESSION sql_mode = ''\"); ?>" | sudo tee connection.php > /dev/null    
 echo "<?php include('$config_path/connection.php');?>" | sudo tee $webroot/NanoLIMS/database_connection.php > /dev/null    
