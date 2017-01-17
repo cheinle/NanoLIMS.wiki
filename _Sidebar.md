@@ -1,3 +1,6 @@
+## Home
+*    [About](https://github.com/cheinle/NanoLIMS/wiki/)
+
 ## Installation
 *    [Installation Decision Tree](https://github.com/cheinle/NanoLIMS/wiki/installation-decision-tree)
 *    [NanoLIMS v2.0 Hosted Installation (via AWS Lightsail)](https://github.com/cheinle/NanoLIMS/wiki/NanoLIMS--v2.0-Hosted-Installation-(via-AWS-Lightsail))
