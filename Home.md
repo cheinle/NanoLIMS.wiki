@@ -33,13 +33,6 @@ If you are wanting to quickly view a NanoLIMS demo, please consider [NanoLIMS v2
 3) Follow the [NanoLIMS v2.0 Manual For Basic Usage](https://github.com/cheinle/NanoLIMS/wiki/NanoLIMS-v2.0-Manual-For-Basic-Usage) to begin recording samples  
 <img src="https://docs.google.com/drawings/d/12nQWAHobKy-6Py4l5jCRXbl00fMX-FjLzsTXseRlcKU/pub?w=480&amp;h=360">
 
-##Synopsis
-
-Laboratory Information Management Systems (LIMS) have grown and changed over the years from simple reporting tools to more elaborate packages including instrument integration, analysis, and complex workflows. At its most basic, LIMS allows users to easily record and access various sample metadata. As the cost of sequencing continues to fall, smaller groups increasingly initiate and manage larger sequencing projects, and must take on the complexity of data storage for high volumes of samples. This has created a need for low cost LIMS that contain flexible input fields to accommodate the unique nature of individual labs. Many labs do not have a dedicated IT position, so LIMS must also be easy to setup and maintain with minimal technical proficiency. 
-
-NanoLIMS is a free and open source web-based application that is available for deployment and customization via GitHub at no cost. NanoLIMS focus is to store sample collection and processing metadata prior to sequencing and analysis pipelines. NanoLIMS was built with the intended use by environmental metagenomics labs and in addition to storing generic sample collection information and DNA/RNA processing information, the user can also add fields specific to the users lab. NanoLIMS can produce a basic sequencing submission form compatible with the proprietary Clarity LIMS system used by some sequencing facilities. To help ease the technical burden associated with web-deployment, NanoLIMS suggests use of commercial web-hosting combined with easy to use NanoLIMS bash scripts for ease of set-up. NanoLIMS documentation gives examples using one product, Amazon Web Services Lightsail.
-
-NanoLIMS overcomes key challenges common in LIMS by giving labs access to a low-cost and open source tool that also has the flexibility to meet individual lab needs by allowing custom recording fields. NanoLIMS manages simple installation through use of easy to run bash scripts combined with suggested web-hosting for simple deployment. By making the web application open source and hosting it on GitHub, we hope to encourage the community to build upon NanoLIMS, making it more robust and tailored to the needs of more researchers.
 
 **Originally Developed and Deployed:**    
 Development: XAMPP v3.2.1 - Apache 2.4.10, MySQL 5.6.20 (no STRICT_TRANS_TABLES mode), PHP 5.5.15 (with mysqli module), phpmyadmin 4.2.7.1  
