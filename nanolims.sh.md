@@ -37,7 +37,8 @@ fi
 \#Change directory to web root    
 cd $webroot    
 
-\#Get NanoLIMS from github    
+\#Get NanoLIMS from github   
+sudo apt-get install git     
 sudo git clone https://github.com/cheinle/NanoLIMS.git    
 
 \#Chamge folder permissions for download files.Change file ownership to apache/php user for ubuntu    
